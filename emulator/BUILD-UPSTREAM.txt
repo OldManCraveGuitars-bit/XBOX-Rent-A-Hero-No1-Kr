@@ -1,0 +1,45 @@
+hakuX Integrated QA2 / Rent A Hero compatibility / 2026-12-02
+
+Includes the complete QA1 source and dependencies with all three existing
+changes: FFII render target region freshness, Genma D24S8 background
+occlusion, and the 512-section XBE loader for Spikeout.
+
+New change: the native XBE loader clears only bit 0 of the optional runtime
+security flags in the loaded certificate, after bounds and media checks.
+The DVD media mask, other flags, region, keys and disc file are preserved.
+This avoids XAPI requesting a signed physical drive security sector from
+an ISO-only virtual drive. NC_DVD_SECURITY_CHECK=1 restores the original
+request for diagnostic comparison.
+
+Sources are based on hakuX v1.3.0, commit:
+a90f01ee4629977b36a76175cbd781d383056293
+All original GPL and dependency license files are included.
+
+Windows tools: Python3, JDK17+, CMake/Ninja, Android SDK build-tools36.1.0,
+Android NDK r30. The scripts default to the existing C:/CODEX/tools paths.
+
+1. python build_emulator.py configure
+2. python build_emulator.py compile
+3. Obtain the unchanged QA1 APK as base-qa1.apk:
+   https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA-20261123.apk
+   SHA256: 354a34522c0dbb03c1abe98df209820863e99e7cc2fa3e50d49f291a5feb2819
+4. Obtain apktool_3.0.3.jar from its official iBotPeaches/Apktool release.
+5. java -jar apktool_3.0.3.jar d -s base-qa1.apk -o emulator-apk
+6. python package_rentfix_qa.py --base-apk base-qa1.apk
+
+The APK retains QA1 frontend DEX, assets and supporting libraries exactly,
+replaces the native core, and uses com.rfandango.haku_x.integratedqa.
+It installs beside QA1 because the old QA1 private signing key is unavailable.
+The packaging script generates a local key if absent; private keys are not
+included in this source archive. Retain that local key for future updates.
+
+Validation: original XBE parser/section limit tests, FFII region-write
+regression tests, and the new bounds/flag-preservation tests passed.
+The new core was built for ARM64 Android API28 and installed on the Nova.
+Rent A Hero passed its former immediate exit and reached its title/menu
+at approximately 60FPS. The user confirmed operation on the device.
+Full-game gameplay and new scene-specific regressions were not tested.
+
+Before first launch, 659 backed-up QA1 files were copied into QA2 and
+verified byte-identical. The existing QA1 app remains installed.
+Game images, account data, saves, backups and signing keys are not included.

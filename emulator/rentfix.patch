@@ -1,0 +1,147 @@
+--- a/native/core/xbe_load.c
++++ b/native/core/xbe_load.c
+@@ -12,6 +12,7 @@
+  */
+ #include "native/core/xbe_load.h"
+ #include "native/core/mods.h"
++#include "native/core/xbe_media.h"
+ 
+ #include <fcntl.h>
+ #include <stdlib.h>
+@@ -183,6 +184,13 @@
+         }
+     }
+ 
++    /* Diagnostic A/B: NC_DVD_SECURITY_CHECK=1 retains the original request. */
++    const char *disc_security = getenv("NC_DVD_SECURITY_CHECK");
++    if ((!disc_security || strcmp(disc_security, "1")) &&
++        nc_xbe_disc_image_certificate(hdr, hdr_size)) {
++        nc_log("hakuX-native", "xbe: title %08x uses disc-image runtime security compatibility", x->title_id);
++    }
++
+     nc_log("hakuX-native-frontier",
+            "stage S0 xbe loaded: title %08x base %08x image %u KiB (%u KiB in memory), %u/%u sections, "
+            "entry %08x, %u kernel imports, tls %08x",
+--- /dev/null
++++ b/native/core/xbe_media.h
+@@ -0,0 +1,49 @@
++/* hakuX native core — disc-image compatibility for the in-memory certificate. */
++#ifndef NATIVE_CORE_XBE_MEDIA_H
++#define NATIVE_CORE_XBE_MEDIA_H
++
++#include <stdbool.h>
++#include <stddef.h>
++#include <stdint.h>
++
++static inline uint32_t nc_xbe_media_rd32(const uint8_t *p)
++{
++    return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 | (uint32_t)p[3] << 24;
++}
++
++/* XAPI's optional runtime security-sector check requires the physical
++ * drive's signed SS.bin, which neither an extracted XISO nor a Redump ISO
++ * supplies. An all-zero READ DVD STRUCTURE reply makes XAPI retry five
++ * times and return to firmware before main (Rent A Hero No.1).
++ *
++ * The native kernel loads disc images, so clear only that optional request
++ * in its loaded certificate. Keep the DVD media mask, region, timestamp,
++ * keys and every other runtime flag. The original file remains unchanged.
++ * Old or incomplete certificates have no such field and are left alone. */
++static inline bool nc_xbe_disc_image_certificate(uint8_t *header, size_t length)
++{
++    const uint32_t security_offset = 0x1D8, security_check = 1, dvd_x2 = 2;
++    if (!header || length < 0x11C || nc_xbe_media_rd32(header) != 0x48454258) {
++        return false;
++    }
++    const uint32_t base = nc_xbe_media_rd32(header + 0x104);
++    const uint32_t cert_va = nc_xbe_media_rd32(header + 0x118);
++    if (cert_va < base) {
++        return false;
++    }
++    const uint64_t offset = (uint64_t)cert_va - base;
++    if (offset > length || length - (size_t)offset < security_offset + 4) {
++        return false;
++    }
++    uint8_t *certificate = header + (size_t)offset;
++    const uint32_t size = nc_xbe_media_rd32(certificate);
++    if (size < security_offset + 4 || size > length - (size_t)offset ||
++        !(nc_xbe_media_rd32(certificate + 0x9C) & dvd_x2) ||
++        !(nc_xbe_media_rd32(certificate + security_offset) & security_check)) {
++        return false;
++    }
++    certificate[security_offset] &= (uint8_t)~security_check;
++    return true;
++}
++
++#endif
+--- /dev/null
++++ b/tests/hle/test_xbe_media.c
+@@ -0,0 +1,56 @@
++#include "native/core/xbe_media.h"
++
++#include <assert.h>
++#include <stdio.h>
++#include <string.h>
++
++static uint8_t header[0x1000], original[sizeof(header)];
++
++static void w32(unsigned offset, uint32_t value)
++{
++    for (unsigned i = 0; i < 4; i++) header[offset + i] = (uint8_t)(value >> (i * 8));
++}
++
++static void fixture(void)
++{
++    memset(header, 0xA6, sizeof(header));
++    w32(0, 0x48454258);
++    w32(0x104, 0x10000);
++    w32(0x118, 0x10180);
++    w32(0x180, 0x1EC);
++    w32(0x180 + 0x9C, 2);
++    w32(0x180 + 0x1D8, 0x80000005);
++    memcpy(original, header, sizeof(header));
++}
++
++static void unchanged(size_t length)
++{
++    memcpy(original, header, sizeof(header));
++    assert(!nc_xbe_disc_image_certificate(header, length));
++    assert(!memcmp(header, original, sizeof(header)));
++}
++
++int main(void)
++{
++    fixture();
++    assert(nc_xbe_disc_image_certificate(header, sizeof(header)));
++    assert(nc_xbe_media_rd32(header + 0x180 + 0x1D8) == 0x80000004);
++    for (size_t i = 0; i < sizeof(header); i++) {
++        if (i != 0x180 + 0x1D8) assert(header[i] == original[i]);
++    }
++    unchanged(sizeof(header));  /* Already adapted: idempotent. */
++
++    fixture(); w32(0x180 + 0x1D8, 0); unchanged(sizeof(header));
++    fixture(); w32(0x180 + 0x9C, 1); unchanged(sizeof(header));  /* HDD-only. */
++    fixture(); w32(0x180, 0x1D0); unchanged(sizeof(header));     /* Older XAPI. */
++    fixture(); w32(0x180, 0x1DA); unchanged(sizeof(header));     /* Partial field. */
++    fixture(); w32(0x180, 0xFFFFFFFF); unchanged(sizeof(header));
++    fixture(); w32(0x118, 0xFFFF); unchanged(sizeof(header));
++    fixture(); w32(0x118, 0xFFFFFFFF); unchanged(sizeof(header));
++    fixture(); w32(0, 0); unchanged(sizeof(header));
++    fixture(); unchanged(0x11B);
++    fixture(); unchanged(0x180 + 0x1DB);
++    assert(!nc_xbe_disc_image_certificate(NULL, sizeof(header)));
++    puts("disc-image certificate compatibility: passed");
++    return 0;
++}
+--- a/tests/hle/CMakeLists.txt
++++ b/tests/hle/CMakeLists.txt
+@@ -18,6 +18,9 @@
+ # Image-alias write coverage needs no Vulkan device or external libraries.
+ add_executable(test_region_writes test_region_writes.c)
+ add_test(NAME test_region_writes COMMAND test_region_writes)
++
++add_executable(test_xbe_media test_xbe_media.c)
++add_test(NAME test_xbe_media COMMAND test_xbe_media)
+ 
+ # Pure modules under test. P1a appends to this list.
+ set(HLE_PURE_SOURCES

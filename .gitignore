@@ -1,0 +1,11 @@
+dist/
+build/
+__pycache__/
+*.pyc
+*.iso
+*.xiso
+*.partial-*
+*.apk
+*.keystore
+*.jks
+patcher/patch-data.zip

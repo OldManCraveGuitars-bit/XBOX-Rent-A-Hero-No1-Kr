@@ -1,0 +1,12 @@
+{
+  "version": "v0.85",
+  "source_size": 7825162240,
+  "source_sha256": "4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047",
+  "target_size": 2482765824,
+  "target_sha256": "7702d96649dbb8c959a5ae04ae2ca263f763f3aec74d2cac88057a19d7deeaca",
+  "source_files": 1451,
+  "patch_files": 111,
+  "patch_bundle_size": 109672351,
+  "patch_bundle_sha256": "cf09a67e9c1606e7e17ae8a5ce569687be798188fcdbf753bfada05aace2a08a",
+  "game_images_included": false
+}

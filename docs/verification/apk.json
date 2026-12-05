@@ -1,0 +1,14 @@
+{
+  "apk_sha256": "b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09",
+  "source_sha256": "c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5",
+  "source_entries": 13691,
+  "core_sha256": "6d63948f6be87d6e997ff9f83b179a3de8b64a96cc9aad08ec5df4a975ff05da",
+  "native_changes_match_source": true,
+  "no_game_images_saves_or_signing_keys": true,
+  "signature_v3_verified": true,
+  "version": "1.3.0-integrated-qa2-rentfix",
+  "version_code": 11,
+  "package": "com.rfandango.haku_x.integratedqa",
+  "upstream_commit": "a90f01ee4629977b36a76175cbd781d383056293",
+  "bundled_debug_support_library": "upstream Khronos validation layer retained"
+}

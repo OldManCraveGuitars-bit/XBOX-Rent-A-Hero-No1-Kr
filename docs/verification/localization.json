@@ -1,0 +1,50 @@
+{
+  "version": "v0.85",
+  "target_sha256": "7702d96649dbb8c959a5ae04ae2ca263f763f3aec74d2cac88057a19d7deeaca",
+  "xbe_sha256": "facad81a1268f6aedcc844336d080141d86a4ba1e029f23166366cdf4e0ddf44",
+  "snr": {
+    "unique": 7057,
+    "translated": 7057,
+    "occurrences": 110014,
+    "translated_occurrences": 110014,
+    "remaining": 0
+  },
+  "indexed_xbe_entries": 2237,
+  "mail_messages": 184,
+  "mail_rows": 3835,
+  "hangul_and_jamo": 11223,
+  "total_glyphs_checked": 14862,
+  "dialogue_conditions_checked": 26108,
+  "atlas_uploads_checked": 856083,
+  "caption_rows": 43,
+  "seca_os_labels": [
+    {
+      "source": "オワリ",
+      "translation": "종료"
+    },
+    {
+      "source": "シゴト",
+      "translation": "업무"
+    },
+    {
+      "source": "セーブ",
+      "translation": "저장"
+    },
+    {
+      "source": "ロード",
+      "translation": "불러오기"
+    },
+    {
+      "source": "メール",
+      "translation": "메일"
+    }
+  ],
+  "seca_os_variants": 4,
+  "seca_os_pc_render_checked": true,
+  "seca_os_other1447_packed_files_unchanged": true,
+  "full_game_playthrough": false,
+  "latest_android_retest": false,
+  "xbox_hardware_verified": false,
+  "user_preserved_world_images": 16,
+  "legacy_usage_unconfirmed": 161
+}
