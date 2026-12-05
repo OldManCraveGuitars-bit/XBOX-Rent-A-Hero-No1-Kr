@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Original Japanese",
+    "third_cell_nontransparent_pixels": 0
+  },
+  {
+    "label": "v0.85 - stale third cell",
+    "third_cell_nontransparent_pixels": 576
+  },
+  {
+    "label": "Fixed - transparent third cell",
+    "third_cell_nontransparent_pixels": 0
+  }
+]

@@ -1,7 +1,7 @@
 {
-  "version": "v0.85",
-  "target_sha256": "7702d96649dbb8c959a5ae04ae2ca263f763f3aec74d2cac88057a19d7deeaca",
-  "xbe_sha256": "facad81a1268f6aedcc844336d080141d86a4ba1e029f23166366cdf4e0ddf44",
+  "version": "v0.851",
+  "target_sha256": "b837cc23dbf9301b37d0394736c4f99a2faf4e5660372a78d442d8fae8ebef55",
+  "xbe_sha256": "aa42dc7581dfc30a3638a138507589d7e5801314e0b1a8a6e612d8dd13eab7b7",
   "snr": {
     "unique": 7057,
     "translated": 7057,
@@ -46,5 +46,9 @@
   "latest_android_retest": false,
   "xbox_hardware_verified": false,
   "user_preserved_world_images": 16,
-  "legacy_usage_unconfirmed": 161
+  "legacy_usage_unconfirmed": 161,
+  "choice_padding_fixed": true,
+  "choice_entries_checked": 10,
+  "choice_dirty_buffer_cases": 160,
+  "manager_exe_checks": 114
 }

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "previous_iso_sha256": "7702d96649dbb8c959a5ae04ae2ca263f763f3aec74d2cac88057a19d7deeaca",
+  "iso_sha256": "b837cc23dbf9301b37d0394736c4f99a2faf4e5660372a78d442d8fae8ebef55",
+  "changed_disc_files": [
+    "DEFAULT.XBE"
+  ],
+  "changed_iso_bytes": 71,
+  "all_other1450_files_and_container_padding_byte_identical": true,
+  "full_iso_size_unchanged": true,
+  "fonts_images_audio_movies_scenarios_mail_unchanged": true
+}

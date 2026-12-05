@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "version": "v0.851",
+  "cause": "Localized fixed-cell option shortened3 cells to2; the original uploader left the third cell unchanged while the sprite still sampled it",
+  "original_japanese_code_compared": true,
+  "emulator_graphics_not_needed_to_reproduce": true,
+  "original_yes_padding_transparent": true,
+  "fixed_entries": 10,
+  "dirty_atlas_cases": 160,
+  "affected_shortened_unique_labels": [
+    "예",
+    "고드"
+  ],
+  "fix": "Pad only choice-ui resources to original cell count with native transparent glyph0; retain half-width spaces",
+  "iso_sha256": "b837cc23dbf9301b37d0394736c4f99a2faf4e5660372a78d442d8fae8ebef55",
+  "xbe_sha256": "aa42dc7581dfc30a3638a138507589d7e5801314e0b1a8a6e612d8dd13eab7b7",
+  "changed_iso_bytes": 71,
+  "only_choice_data_and_xbe_section_digests_changed": true,
+  "all_other1450_files_and_container_padding_identical": true,
+  "runtime_code_font_spacing_images_lyrics_unchanged": true,
+  "manager_exe_checks": 114,
+  "pc_boot_verified": true,
+  "all10_strings_loaded_exactly": true,
+  "choice_window_gameplay_visual_retest": false,
+  "android_scene_retest": false,
+  "apk_changed": false,
+  "original_hdd_and_eeprom_preserved": true
+}

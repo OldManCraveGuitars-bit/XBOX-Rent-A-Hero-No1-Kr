@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "xbe_sha256": "aa42dc7581dfc30a3638a138507589d7e5801314e0b1a8a6e612d8dd13eab7b7",
+  "entries_checked": 10,
+  "cases": 160,
+  "atlas_addresses": [
+    "0xcd89000",
+    "0xcda8000"
+  ],
+  "all_fixed_cells_uploaded": true,
+  "padding_transparent": true,
+  "all_glyph_pixels_exact": true,
+  "unselected_pixels_preserved": true,
+  "original_japanese_yes_padding_transparent": true,
+  "halfwidth_space_codes_preserved": true,
+  "runtime_code_changed": false,
+  "emulator_graphics_code_used": false,
+  "game_files_written": false
+}

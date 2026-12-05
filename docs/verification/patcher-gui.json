@@ -1,6 +1,6 @@
 {
-  "version": "v0.85",
-  "executable": "Rent-A-Hero-No1-Kr-Patcher-v0.85.exe",
+  "version": "v0.851",
+  "executable": "Rent-A-Hero-No1-Kr-Patcher-v0.851.exe",
   "gui_window_opened": true,
   "korean_labels_and_version_visible": true,
   "input_and_output_browse_buttons_visible": true,
@@ -8,5 +8,5 @@
   "progress_log_start_cancel_controls_visible": true,
   "no_gui_patching_invoked": true,
   "gui_closed_normally": true,
-  "exe_sha256": "f12ae8e80bc72b15642bf12390e01c1ebcbdc341d926ab06478ab43eb814fb6b"
+  "exe_sha256": "ffd528cce91183fa661d1db113414c9af7091d3caa592b48f8be296f9bf23a01"
 }

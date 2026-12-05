@@ -1,0 +1,30 @@
+--- a/tools/embedded_text.py
++++ b/tools/embedded_text.py
+@@ -163,7 +163,18 @@
+     if row['group']=='frontend-save' and row['index'] in (15,29):
+         assert text==row['source'],row['id']
+         return bytes.fromhex(row['raw'])
+-    return encode(text,KOREAN) if row['id'] in values else bytes.fromhex(row['raw'])
++    raw=encode(text,KOREAN) if row['id'] in values else bytes.fromhex(row['raw'])
++    if row['group']=='choice-ui' and row['id'] in values:
++        # 7DE71 writes fixed24px cells, and the option sprites still sample the
++        # original3/5 cells. Shorter labels must erase those remaining cells.
++        # Keep real spaces half-width; code0 is transparent atlas padding only.
++        codes=words(raw);capacity=len(bytes.fromhex(row['raw']))//2-1
++        if not codes or codes[-1]!=0x8000 or any(c&0x8000 for c in codes[:-1]):
++            raise ValueError('선택지에는 줄바꿈·이벤트 코드 없이 문구만 입력하세요.')
++        if len(codes)-1>capacity:
++            raise ValueError(f'선택지는 원래 글자판 {capacity}칸 안에 들어가야 합니다.')
++        raw=struct.pack('<'+'H'*(capacity+1),*(codes[:-1]+[0]*(capacity+1-len(codes))+[0x8000]))
++    return raw
+ 
+ 
+ def expanded_resource_text(group,text,values=None,path=()):
+@@ -190,6 +201,7 @@
+         assert row['source'].count('\n')==text.count('\n'),row['id']
+     assert not re.search(JAPANESE,text),row['id']
+     raw=encode(text,KOREAN)
++    if row['group']=='choice-ui':encode_row(row,{row['id']:text})
+     if row['group'] in {'pickup-success','pickup-full'}:
+         assert words(raw)[0]==0x9400,'Keep the native item token in the first word'
+         results=[]

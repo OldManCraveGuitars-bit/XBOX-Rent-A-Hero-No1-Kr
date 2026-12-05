@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "previous_sha256": "facad81a1268f6aedcc844336d080141d86a4ba1e029f23166366cdf4e0ddf44",
+  "xbe_sha256": "aa42dc7581dfc30a3638a138507589d7e5801314e0b1a8a6e612d8dd13eab7b7",
+  "changed_bytes": 71,
+  "only_choice_table_pool_and_section_hashes_changed": true,
+  "all_runtime_code_and_embedded_font_and_lyric_modules_byte_identical": true,
+  "translation_text_files_unchanged": true
+}

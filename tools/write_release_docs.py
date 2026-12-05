@@ -1,27 +1,28 @@
-"""Write the v0.85 README, release notes and SHA-256 lists from shipped bytes."""
+"""Write the v0.851 README, release notes and SHA-256 lists from shipped bytes."""
 from pathlib import Path
 import hashlib,json,shutil
 
 ROOT=Path(__file__).resolve().parents[1]
 REPO='https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr'
-TAG='v0.85'
+TAG='v0.851'
 def sha(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def main():
     delta=json.loads((ROOT/'docs/verification/patch-data.json').read_text(encoding='utf8'))
-    verification=json.loads((ROOT/'docs/verification/patcher-exe.json').read_text(encoding='utf8'));assert verification['passed']
+    verification=json.loads((ROOT/'docs/verification/patcher-exe.json').read_text(encoding='utf8'));assert verification['passed'] and verification['version']==TAG
     apk=json.loads((ROOT/'docs/verification/apk.json').read_text(encoding='utf8'))
-    name='Rent-A-Hero-No1-Kr-patch-data-v0.85.zip';shutil.copy2(ROOT/'patcher/patch-data.zip',ROOT/'dist'/name)
-    assets=['Rent-A-Hero-No1-Kr-Patcher-v0.85.exe',name,'hakuX-Integrated-QA2-RentHero-20261202.apk','hakuX-Integrated-QA2-RentHero-source-20261202.zip']
+    name='Rent-A-Hero-No1-Kr-patch-data-v0.851.zip';shutil.copy2(ROOT/'patcher/patch-data.zip',ROOT/'dist'/name)
+    assets=['Rent-A-Hero-No1-Kr-Patcher-v0.851.exe',name,'hakuX-Integrated-QA2-RentHero-20261202.apk','hakuX-Integrated-QA2-RentHero-source-20261202.zip']
     records=[dict(file=n,size=(ROOT/'dist'/n).stat().st_size,sha256=sha(ROOT/'dist'/n)) for n in assets]
+    assert records[0]['sha256']==verification['executable_sha256'] and records[1]['sha256']==verification['patch_bundle_sha256']
     assert records[1]['sha256']==delta['patch_bundle_sha256'] and records[2]['sha256']==apk['apk_sha256'] and records[3]['sha256']==apk['source_sha256']
     checksums=''.join(f'{r["sha256"]}  {r["file"]}\n' for r in records)
     (ROOT/'dist/SHA256SUMS.txt').write_text(checksums,encoding='utf8');(ROOT/'SHA256SUMS.txt').write_text(checksums,encoding='utf8')
     rows='\n'.join(f'| [{r["file"]}]({REPO}/releases/download/{TAG}/{r["file"]}) | {r["size"]:,} | `{r["sha256"]}` |' for r in records)
     original=(f'| 일본판 원본 전체 ISO | {delta["source_size"]:,} | `{delta["source_sha256"]}` |\n'
-              f'| v0.85 패치 결과 XISO | {delta["target_size"]:,} | `{delta["target_sha256"]}` |')
+              f'| v0.851 패치 결과 XISO | {delta["target_size"]:,} | `{delta["target_sha256"]}` |')
     compact=next(r for r in verification['runs'] if r['input_kind']=='compact-xiso')
-    hashes=f'''# v0.85 SHA-256
+    hashes=f'''# v0.851 SHA-256
 
 파일 이름 변경은 해시에 영향을 주지 않습니다. `SHA256SUMS.txt`는 릴리스에 첨부한4개 파일의 실제 바이트에서 계산했습니다.
 
@@ -40,7 +41,7 @@ APK 내부 `libhakuxcore.so`: `{apk['core_sha256']}`.
 Windows PowerShell에서 확인:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\\Rent-A-Hero-No1-Kr-Patcher-v0.85.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\\Rent-A-Hero-No1-Kr-Patcher-v0.851.exe'
 ```
 '''
     (ROOT/'docs/HASHES.md').write_text(hashes,encoding='utf8')
@@ -48,35 +49,52 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\\Rent-A-Hero-No1-Kr-Patcher-v0.85
 
 # XBOX-Rent-A-Hero-No1-Kr
 
-**렌타 히어로 No.1 · Xbox 일본판 한국어 패치 v0.85**
+**렌타 히어로 No.1 · Xbox 일본판 한국어 패치 v0.851**
 
 시나리오·게임 내 문구·주요 메뉴와 타이틀을 한국어로 바꿉니다. 한글 자모 조합 이름 입력과 노래 가사 자막을 지원합니다. 원작의 글자 크기와 분위기를 살리고, 공백은 반각을 사용합니다.
 
-**[v0.85 다운로드]({REPO}/releases/tag/{TAG}) · [개조 hakuX APK 설명](emulator/README-KO.md) · [전체 해시 목록](docs/HASHES.md)**
+**[v0.851 다운로드]({REPO}/releases/tag/{TAG}) · [개조 hakuX APK 설명](emulator/README-KO.md) · [전체 해시 목록](docs/HASHES.md)**
 
 ## 다운로드 파일
 
 | 파일 | 용도 |
 | --- | --- |
-| `Rent-A-Hero-No1-Kr-Patcher-v0.85.exe` | Windows용 독립 실행 패처. Python 설치 없이 사용하며 차분 데이터가 내장되어 있습니다. |
+| `Rent-A-Hero-No1-Kr-Patcher-v0.851.exe` | Windows용 독립 실행 패처. Python 설치 없이 사용하며 차분 데이터가 내장되어 있습니다. |
 | `hakuX-Integrated-QA2-RentHero-20261202.apk` | 렌타 히어로 DVD 인증 종료 문제를 수정한 Android ARM64용 비공식 hakuX. |
 | `hakuX-Integrated-QA2-RentHero-source-20261202.zip` | APK의 전체 대응 소스·의존성·라이선스·빌드 절차. |
-| `Rent-A-Hero-No1-Kr-patch-data-v0.85.zip` | 소스에서 패처를 실행하거나 재빌드할 때 필요한 차분 묶음. EXE 사용자는 별도로 받을 필요가 없습니다. |
+| `Rent-A-Hero-No1-Kr-patch-data-v0.851.zip` | 소스에서 패처를 실행하거나 재빌드할 때 필요한 차분 묶음. EXE 사용자는 별도로 받을 필요가 없습니다. |
 | `SHA256SUMS.txt` | 배포 파일4개의 SHA-256. |
 
 본인이 보유한 **Xbox 일본판 원본 ISO/XISO**를 준비해야 합니다. 원본 게임 이미지·BIOS·사용자 세이브는 배포하지 않습니다.
 
 ## 패치 방법
 
-1. Windows에서 `Rent-A-Hero-No1-Kr-Patcher-v0.85.exe`를 실행합니다.
+1. Windows에서 `Rent-A-Hero-No1-Kr-Patcher-v0.851.exe`를 실행합니다.
 2. 일본판 원본 ISO 또는 같은 파일 구성을 가진 compact XISO를 선택합니다.
 3. 새 파일 저장 위치를 정하고 **한국어 패치 시작**을 누릅니다. 출력과 임시 작업에 사용할3GB 이상의 여유 공간을 확보하세요.
 4. 패처가 원본 파일1451개를 검사하고111개 파일에 차분을 적용한 뒤 완성 이미지의 SHA-256까지 확인합니다.
-5. 생성한 `Rent-A-Hero-No1-KO-v0.85.xiso.iso`를 Android 기기로 복사해 첨부 hakuX APK에서 실행합니다.
+5. 생성한 `Rent-A-Hero-No1-KO-v0.851.xiso.iso`를 Android 기기로 복사해 첨부 hakuX APK에서 실행합니다.
 
 원본은 읽기 전용으로 열며 기존 출력 파일은 덮어쓰지 않습니다. 파일 구성·내용이 다른 판본이나 이전 한글판은 원본 검사에서 중단됩니다. 패치 결과 크기는 **{delta['target_size']:,} bytes**입니다.
 
-## v0.85 내용
+## v0.851 수정 — ‘예’ 오른쪽 깨짐
+
+원본 일본판과 같은 글자 업로드 코드를 CPU 수준에서 비교한 결과, **한글판의 선택지 빈칸 처리 문제**였습니다. 원본 `はい＋빈칸`은3칸을 덮어쓰지만 v0.85의 `예＋반각 공백`은2칸만 써서 마지막 칸에 이전 이미지가 남을 수 있었습니다.
+
+선택지의 남은 칸을 투명 글리프로 채우도록 수정했습니다. 같은 문제가 가능했던 `고드`와 중복 선택지를 포함해10개 항목,160개 더러운 버퍼 조건을 검사했습니다. 반각 공백·글꼴·표시 크기는 유지됩니다.
+
+- v0.85와 비교해 XBE의 선택지 표·문자열과 섹션 검증 해시만71바이트 변경했습니다.
+- 나머지1450개 파일과 ISO의 빈 영역까지 바이트가 같습니다.
+- APK의 수정이나 재설치는 필요하지 않습니다. 첨부 APK와 대응 소스는 v0.85와 같은 QA2입니다.
+- 실제 로드된 수정 문자열을 PC에서 확인했습니다. 이번 수정의 Android 장면 재시험은 수행하지 않았습니다.
+
+![원본 일본판·v0.85·v0.851의 선택지 칸 비교](docs/screenshots/choice-atlas-v085-v0851.png)
+
+위 이미지는 원래 Xbox 글자 작성 코드로 이전 그림이 남은 버퍼를 재현한 검사 결과입니다. [원인·수정 설명](docs/CHOICE-ATLAS-FIX.md)
+
+v0.85 사용자는 일본판 원본에 새 패처를 적용해 만든 v0.851 게임 이미지를 사용하세요. 게임을 완전히 종료한 뒤 새 이미지로 부팅하고 일반 게임 세이브를 불러오세요. 이전 에뮬레이터 중간 저장 상태(savestate)는 이전 실행 파일·선택지 버퍼를 되살릴 수 있습니다. 기존 APK는 그대로 사용합니다.
+
+## 기존 한국어화 내용
 
 - 등록한 시나리오 고유 문구7057개, 실행 파일 문구2237개와 개발진·팬 메일184통/3835행을 한국어화했습니다.
 - 아이템·기술·의뢰·도움말·운세·저장/불러오기 등 주요 문구와 타이틀·메뉴 글자를 한국어화했습니다.
@@ -88,7 +106,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\\Rent-A-Hero-No1-Kr-Patcher-v0.85
 
 ## Android용 개조 hakuX
 
-첨부 APK는 **hakuX v1.3.0 기반 Integrated QA2**입니다. 게임 패치 v0.85와 APK 버전 `1.3.0-integrated-qa2-rentfix`는 구분됩니다.
+첨부 APK는 **hakuX v1.3.0 기반 Integrated QA2**입니다. 게임 패치 v0.851와 APK 버전 `1.3.0-integrated-qa2-rentfix`는 구분됩니다.
 
 기존 hakuX에서 DVD 인증을5회 재시도한 뒤 게임이 종료되는 문제를 해결하기 위해, 메모리에 로드한 XBE 인증서의 선택적 DVD 검사 플래그1비트만 조정합니다. 디스크의 ISO/XBE에는 쓰지 않습니다. 령2·귀무자·스파이크아웃의 기존 QA 수정도 유지합니다.
 
@@ -118,10 +136,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\\Rent-A-Hero-No1-Kr-Patcher-v0.85
 
 - 배포 EXE에 일본판 전체 ISO와 compact XISO를 각각 넣어 **동일한 최종 SHA-256**의 이미지를 생성했습니다. 원본 보존, 잘못된 입력·덮어쓰기 거부, 취소 시 정리도 확인했습니다.
 - 원래 게임 코드로 전체 대사26108조건과 글자 업로드856083회, 총14862개 글리프를 검사했습니다. 검수 조건에서 대사창 넘침과 캐시 경계 초과는0건입니다.
-- PC에서 최신 SECA OS5문구와 좌우 전환, 실제 로드된 글자 모델과 메모리 공간을 확인했습니다. 기존 한글판과 비교해 이번 UI 수정은4개 NJ 파일만 바뀌고 나머지1447파일은 같습니다.
+- PC에서 최신 SECA OS5문구와 좌우 전환, 실제 로드된 글자 모델과 메모리 공간을 확인했습니다. v0.85에서 적용한 SECA OS4개 NJ 자원과 나머지 영상·이미지를 그대로 유지합니다.
 - Android APK는 이전 기기 시험에서 Nova / Android13 / Adreno740으로 즉시 종료 지점을 통과해 타이틀·메뉴까지 확인했고 사용자가 작동을 확인했습니다. 이번 게시 과정에서는 서명·코어·대응 소스와 회귀검사를 다시 확인했습니다.
 
-**v0.85는 전체 게임 완주 검수를 마친 최종판이 아닙니다.** 일부 배경·소품·보존 지정 이미지의 일본어는 유지합니다. 영상 내부 문구 전체를 다시 그리는 작업은 보류되어 있으며, 사용이 확인되지 않은 구형 문구는 그대로 두었습니다. 최신 v0.85의 Android 재시험·Xbox 실기 실행·전체 플레이 검수는 완료되지 않았습니다.
+**v0.851는 전체 게임 완주 검수를 마친 최종판이 아닙니다.** 일부 배경·소품·보존 지정 이미지의 일본어는 유지합니다. 영상 내부 문구 전체를 다시 그리는 작업은 보류되어 있으며, 사용이 확인되지 않은 구형 문구는 그대로 두었습니다. 최신 v0.851의 Android 재시험·Xbox 실기 실행·전체 플레이 검수는 완료되지 않았습니다.
 
 ## SHA-256
 
@@ -133,7 +151,7 @@ EXE·APK·차분·소스 ZIP의 값은 [docs/HASHES.md](docs/HASHES.md)와 [SHA2
 
 ## 패처 소스 실행·빌드
 
-Python3.10이상에서 사용할 수 있습니다. 릴리스의 `Rent-A-Hero-No1-Kr-patch-data-v0.85.zip`을 받아 **압축을 풀지 말고** `patcher/patch-data.zip`으로 저장합니다.
+Python3.10이상에서 사용할 수 있습니다. 릴리스의 `Rent-A-Hero-No1-Kr-patch-data-v0.851.zip`을 받아 **압축을 풀지 말고** `patcher/patch-data.zip`으로 저장합니다.
 
 ```powershell
 python patcher/patcher.py
@@ -150,10 +168,10 @@ powershell -ExecutionPolicy Bypass -File tools/build_patcher.ps1
 에뮬레이터: [rfandango/hakuX v1.3.0](https://github.com/rfandango/hakuX/tree/v1.3.0). 글꼴·자체 패처·APK의 라이선스는 [THIRD_PARTY.md](THIRD_PARTY.md)와 각 라이선스 파일을 참고하세요.
 '''
     (ROOT/'README.md').write_text(readme,encoding='utf8')
-    image=f'{REPO}/raw/v0.85/docs/screenshots/'
+    image=f'{REPO}/raw/v0.851/docs/screenshots/'
     release=f'''![한국어 타이틀]({image}title.png)
 
-# 렌타 히어로 No.1 Xbox 한국어 패치 v0.85
+# 렌타 히어로 No.1 Xbox 한국어 패치 v0.851
 
 일본판 원본 ISO/XISO에 적용하는 Windows EXE 패처와 Android용 개조 hakuX APK를 제공합니다.
 
@@ -162,15 +180,27 @@ powershell -ExecutionPolicy Bypass -File tools/build_patcher.ps1
 - SECA OS 메일·종료·업무·저장·불러오기5문구 수정, 진입/전환 자원4벌에 반영.
 - 가사43개를 하단 중앙으로 배치.
 
+## v0.851에서 고친 문제
+
+‘예’ 오른쪽에 이전 그림이 남는 한글판 선택지 처리를 수정했습니다. 원본은3칸을 덮어쓰며 한글판은2칸만 쓰던 차이를 고쳤습니다. ‘고드’와 중복 문구를 포함한10개 선택지·160조건을 검사했습니다. 반각 공백·폰트·크기는 유지합니다.
+
+XBE의 선택지 데이터와 섹션 검증 해시만71바이트 변경됐고, 다른1450개 파일 및 ISO 빈 영역은 v0.85와 같습니다. APK는 같은 QA2이므로 이번 문제 해결을 위한 에뮬레이터 재설치는 필요하지 않습니다.
+
+[원인·검증 상세]({REPO}/blob/v0.851/docs/CHOICE-ATLAS-FIX.md)
+
+![원본 코드 출력 비교]({image}choice-atlas-v085-v0851.png)
+
+v0.85 사용자는 일본판 원본에 새 패처를 적용해 만든 v0.851 게임 이미지를 사용하세요. 게임을 완전히 종료한 뒤 새 이미지로 부팅하고 일반 게임 세이브를 불러오세요. 이전 에뮬레이터 중간 저장 상태(savestate)는 이전 실행 파일·선택지 버퍼를 되살릴 수 있습니다. 기존 APK는 그대로 사용합니다.
+
 ## 받는 파일
 
-1. **게임 패치:** `Rent-A-Hero-No1-Kr-Patcher-v0.85.exe`를 Windows에서 실행하고 일본판 원본을 선택합니다. Python이나 별도 차분 파일 없이 사용합니다.
+1. **게임 패치:** `Rent-A-Hero-No1-Kr-Patcher-v0.851.exe`를 Windows에서 실행하고 일본판 원본을 선택합니다. Python이나 별도 차분 파일 없이 사용합니다.
 2. **Android 실행:** `hakuX-Integrated-QA2-RentHero-20261202.apk`를 설치합니다. 기존 DVD 인증 재시도 후 종료 문제를 수정한 비공식 QA2입니다.
 3. **APK 대응 소스:** `hakuX-Integrated-QA2-RentHero-source-20261202.zip`.
-4. **개발자용 차분:** `Rent-A-Hero-No1-Kr-patch-data-v0.85.zip`. EXE 사용자에게는 별도 다운로드가 필요 없습니다.
+4. **개발자용 차분:** `Rent-A-Hero-No1-Kr-patch-data-v0.851.zip`. EXE 사용자에게는 별도 다운로드가 필요 없습니다.
 5. **검증:** `SHA256SUMS.txt`.
 
-[패치·설치 설명]({REPO}/tree/v0.85#패치-방법) · [개조 APK 상세]({REPO}/blob/v0.85/emulator/README-KO.md)
+[패치·설치 설명]({REPO}/tree/v0.851#패치-방법) · [개조 APK 상세]({REPO}/blob/v0.851/emulator/README-KO.md)
 
 ## 스크린샷
 
@@ -186,7 +216,7 @@ SECA OS·하단 자막은 최신 PC 실행 화면이며, 이름 입력·도입�
 
 배포 EXE로 원본 전체 ISO와 compact XISO에서 동일한 결과를 만들었으며, 파일1451개와 차분111개·최종 해시를 검증했습니다. 최신 UI는 PC에서 확인했고 APK는 이전 기기 부팅 기록과 이번 서명·코어·소스·회귀검사 결과를 함께 제공합니다.
 
-전체 게임 완주·최신 Android 재시험·Xbox 실기 검수는 완료되지 않았습니다. 보존 지정 배경·소품과 일부 구형 문구·영상 내부의 일본어는 남아 있습니다. APK 자체 버전은 `1.3.0-integrated-qa2-rentfix`이며 게임 패치 v0.85와 별개입니다.
+전체 게임 완주·최신 Android 재시험·Xbox 실기 검수는 완료되지 않았습니다. 보존 지정 배경·소품과 일부 구형 문구·영상 내부의 일본어는 남아 있습니다. APK 자체 버전은 `1.3.0-integrated-qa2-rentfix`이며 게임 패치 v0.851와 별개입니다.
 
 ## SHA-256
 
@@ -200,7 +230,7 @@ SECA OS·하단 자막은 최신 PC 실행 화면이며, 이름 입력·도입�
 
 원본 게임 이미지·BIOS·세이브·서명 개인 키는 포함하지 않습니다. hakuX의 전체 대응 소스·의존성·빌드 스크립트·라이선스는 첨부 소스 ZIP에 있습니다.
 '''
-    (ROOT/'docs/RELEASE-v0.85.md').write_text(release,encoding='utf8')
+    (ROOT/'docs/RELEASE-v0.851.md').write_text(release,encoding='utf8')
     (ROOT/'docs/verification/release-assets.json').write_text(json.dumps(dict(version=TAG,assets=records),indent=2)+'\n',encoding='utf8')
     print('README, release notes,4 asset hashes and screenshots linked')
 
