@@ -1,5 +1,5 @@
 {
-  "version": "v0.86",
+  "version": "v0.861",
   "frozen_executable": true,
   "tests": [
     "invalid ISO rejected without output",
@@ -9,28 +9,28 @@
   ],
   "runs": [
     {
-      "version": "v0.86",
+      "version": "v0.861",
       "size": 2482765824,
       "source_sha256": "4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047",
-      "target_sha256": "f3ece767b380bdf90cdb46a56016e3f9ce76472719d95c9a9143b4e5d15fc0be",
+      "target_sha256": "2f6fbaa987c19ed64c8d9d7228d0aebaba660fc51aef1e5780086c551687ab82",
       "source_files_verified": 1451,
       "patch_files_verified": 113,
       "source_preserved": true,
       "input_kind": "retail-full-iso"
     },
     {
-      "version": "v0.86",
+      "version": "v0.861",
       "size": 2482765824,
       "source_sha256": "e739a3e23e4c91323541bbdc302f1f76baa678525c00134c2fb5be0af1af6dc7",
-      "target_sha256": "f3ece767b380bdf90cdb46a56016e3f9ce76472719d95c9a9143b4e5d15fc0be",
+      "target_sha256": "2f6fbaa987c19ed64c8d9d7228d0aebaba660fc51aef1e5780086c551687ab82",
       "source_files_verified": 1451,
       "patch_files_verified": 113,
       "source_preserved": true,
       "input_kind": "compact-xiso"
     }
   ],
-  "executable_sha256": "91f2b1e67292aab2b0650b83be5cfcb86e4008469a9a176b0d7cce93496a9c8b",
-  "patch_bundle_sha256": "1e292b4eebe3a1923e5bac6389cd8d8359159ae8833d7f56adf2eb7a35736b36",
+  "executable_sha256": "db6e8a29ad46d277dd410a7ac4830f244ddb5846b3f7d6d9ca31fcc5936feb3e",
+  "patch_bundle_sha256": "be6d038e73f83ceca8cbe4b8c134b51c512289ffd2b8db4bfdb414411e5b338e",
   "passed": true,
   "all_outputs_match_reference": true,
   "source_original_unchanged": true,

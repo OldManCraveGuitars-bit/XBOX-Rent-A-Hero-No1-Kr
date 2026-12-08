@@ -2,51 +2,52 @@
 
 # XBOX-Rent-A-Hero-No1-Kr
 
-**렌타 히어로 No.1 · Xbox 일본판 한국어 패치 v0.86**
+**렌타 히어로 No.1 · Xbox 일본판 한국어 패치 v0.861**
 
 시나리오·게임 내 문구·주요 메뉴와 타이틀을 한국어로 바꿉니다. 한글 자모 조합 이름 입력과 노래 가사 자막을 지원합니다. 원작의 글자 크기와 분위기를 살리고, 공백은 반각을 사용합니다.
 
-**[v0.86 다운로드](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/tag/v0.86) · [개조 hakuX APK 설명](emulator/README-KO.md) · [전체 해시 목록](docs/HASHES.md)**
+**[v0.861 다운로드](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/tag/v0.861) · [개조 hakuX APK 설명](emulator/README-KO.md) · [전체 해시 목록](docs/HASHES.md)**
 
 ## 다운로드 파일
 
 | 파일 | 용도 |
 | --- | --- |
-| `Rent-A-Hero-No1-Kr-Patcher-v0.86.exe` | Windows용 독립 실행 패처. Python 설치 없이 사용하며 차분 데이터가 내장되어 있습니다. |
+| `Rent-A-Hero-No1-Kr-Patcher-v0.861.exe` | Windows용 독립 실행 패처. Python 설치 없이 사용하며 차분 데이터가 내장되어 있습니다. |
 | `hakuX-Integrated-QA2-RentHero-20261202.apk` | 렌타 히어로 DVD 인증 종료 문제를 수정한 Android ARM64용 비공식 hakuX. |
 | `hakuX-Integrated-QA2-RentHero-source-20261202.zip` | APK의 전체 대응 소스·의존성·라이선스·빌드 절차. |
-| `Rent-A-Hero-No1-Kr-patch-data-v0.86.zip` | 소스에서 패처를 실행하거나 재빌드할 때 필요한 차분 묶음. EXE 사용자는 별도로 받을 필요가 없습니다. |
+| `Rent-A-Hero-No1-Kr-patch-data-v0.861.zip` | 소스에서 패처를 실행하거나 재빌드할 때 필요한 차분 묶음. EXE 사용자는 별도로 받을 필요가 없습니다. |
 | `SHA256SUMS.txt` | 배포 파일4개의 SHA-256. |
 
 본인이 보유한 **Xbox 일본판 원본 ISO/XISO**를 준비해야 합니다. 원본 게임 이미지·BIOS·사용자 세이브는 배포하지 않습니다.
 
 ## 패치 방법
 
-1. Windows에서 `Rent-A-Hero-No1-Kr-Patcher-v0.86.exe`를 실행합니다.
+1. Windows에서 `Rent-A-Hero-No1-Kr-Patcher-v0.861.exe`를 실행합니다.
 2. 일본판 원본 ISO 또는 같은 파일 구성을 가진 compact XISO를 선택합니다.
 3. 새 파일 저장 위치를 정하고 **한국어 패치 시작**을 누릅니다. 출력과 임시 작업에 사용할3GB 이상의 여유 공간을 확보하세요.
 4. 패처가 원본 파일1451개를 검사하고113개 파일에 차분을 적용한 뒤 완성 이미지의 SHA-256까지 확인합니다.
-5. 생성한 `Rent-A-Hero-No1-KO-v0.86.xiso.iso`를 Android 기기로 복사해 첨부 hakuX APK에서 실행합니다.
+5. 생성한 `Rent-A-Hero-No1-KO-v0.861.xiso.iso`를 Android 기기로 복사해 첨부 hakuX APK에서 실행합니다.
 
 원본은 읽기 전용으로 열며 기존 출력 파일은 덮어쓰지 않습니다. 파일 구성·내용이 다른 판본이나 이전 한글판은 원본 검사에서 중단됩니다. 패치 결과 크기는 **2,482,765,824 bytes**입니다.
 
-## v0.86 수정 — 상점 메뉴·금액 표시
+## v0.861 수정 — ‘기부’에 겹친 일본어 획 제거
 
-- SECA 상점의 `きふ / レンタル料`를 **기부 / 대여료**로 바꿨습니다. 같은 방식의 은행 메뉴 **예금 / 인출 / 기부**도 반영했습니다.
-- 원래 3D 글자 모델만 글꼴 윤곽으로 교체했습니다. 배경·테두리·재질·동작은 유지하고 글자를 가로로 늘이지 않습니다.
-- `고드` 아래의 가는 잔상은 금액 전용 글자판의 아래·오른쪽 여백이 초기화되지 않아 생겼습니다. 원본 일본판 코드에서도 같은 미초기화 영역을 확인했습니다. 해당8192바이트 글자판만 기존 초기화 시작 시 투명하게 비웁니다.
-- 금액·숫자·글자 크기·좌표·반각 공백과 v0.851의 선택지 빈칸 수정은 유지합니다. 다른1448개 디스크 파일은 v0.851과 바이트가 같습니다.
-- APK는 같은 QA2입니다. 새 APK 설치 없이 게임 이미지만 새로 패치해 사용하면 됩니다.
+![은행·SECA 상점 수정 전후](docs/screenshots/donate-strokes-v0861.png)
+
+v0.86의 은행과 SECA 상점에서 **기부**의 `부` 위에 원래 일본어 획이 하나씩 남아 겹치는 실수를 수정했습니다. 기존에 바꾼 5문구를 다시 확인했고, 앞서 작업한 SECA OS 20문구도 같은 누락이 없는지 검사했습니다.
+
+- 원래 글자 노드 구성을 독립적으로 읽어 **25문구·6파일·21그룹**의 구성요소를 모두 대조했습니다.
+- 은행·SECA 상점의 누락된 획 하나씩만 숨겼습니다. v0.86과 비교하면 디스크 전체에서 **2바이트만 다릅니다.** 실행파일·글꼴·문장·금액 표시·다른1449개 파일은 같습니다.
+- 글자 구성을 하나라도 빠뜨리면 빌드가 실패하도록 검사했습니다. 상점의 원래29개 구성요소를 하나씩 누락시킨29개 조건을 모두 거부했습니다.
+- PC에서 은행 **예금·인출·기부**, SECA 상점 **기부·대여료**를 다시 확인했습니다. 글꼴·크기·가로세로 비율은 바꾸지 않았습니다.
 
 | SECA 상점 | 은행 |
 | --- | --- |
-| ![기부·대여료](docs/screenshots/shop-seca-v086.png) | ![예금·인출·기부](docs/screenshots/shop-bank-v086.png) |
+| ![수정한 기부·대여료](docs/screenshots/shop-seca-v0861.png) | ![수정한 예금·인출·기부](docs/screenshots/shop-bank-v0861.png) |
 
-![일반 상점의 금액 표시](docs/screenshots/shop-money-v086.png)
+[원인·수정·검증 상세](docs/SHOP-GLYPH-FIX.md) · [v0.86의 금액 여백 수정](docs/SHOP-UI-FIX.md) · [v0.851의 선택지 수정](docs/CHOICE-ATLAS-FIX.md)
 
-실제 PC 실행 화면입니다. [원인·수정·검증 상세](docs/SHOP-UI-FIX.md). 이전 선택지 문제는 [v0.851 검증 기록](docs/CHOICE-ATLAS-FIX.md)에 있습니다.
-
-일본판 원본에 새 패처를 적용하세요. 게임을 완전히 종료한 뒤 새 이미지로 부팅하고 일반 게임 세이브를 불러오세요. 이전 중간 저장 상태(savestate)는 이전 실행 파일과 글자판을 되살릴 수 있습니다.
+일본판 원본에 새 패처를 적용하세요. 게임을 완전히 종료한 뒤 새 이미지로 부팅하고 일반 게임 세이브를 불러오세요. 이전 중간 저장 상태(savestate)는 이전 메뉴 모델을 되살릴 수 있습니다. APK는 이전과 같은 QA2이므로 다시 설치할 필요가 없습니다.
 
 ## 기존 한국어화 내용
 
@@ -60,7 +61,7 @@
 
 ## Android용 개조 hakuX
 
-첨부 APK는 **hakuX v1.3.0 기반 Integrated QA2**입니다. 게임 패치 v0.86과 APK 버전 `1.3.0-integrated-qa2-rentfix`는 구분됩니다.
+첨부 APK는 **hakuX v1.3.0 기반 Integrated QA2**입니다. 게임 패치 v0.861과 APK 버전 `1.3.0-integrated-qa2-rentfix`는 구분됩니다.
 
 기존 hakuX에서 DVD 인증을5회 재시도한 뒤 게임이 종료되는 문제를 해결하기 위해, 메모리에 로드한 XBE 인증서의 선택적 DVD 검사 플래그1비트만 조정합니다. 디스크의 ISO/XBE에는 쓰지 않습니다. 령2·귀무자·스파이크아웃의 기존 QA 수정도 유지합니다.
 
@@ -93,20 +94,20 @@
 - PC에서 최신 SECA OS5문구와 좌우 전환, 실제 로드된 글자 모델과 메모리 공간을 확인했습니다. v0.85에서 적용한 SECA OS4개 NJ 자원과 나머지 영상·이미지를 그대로 유지합니다.
 - Android APK는 이전 기기 시험에서 Nova / Android13 / Adreno740으로 즉시 종료 지점을 통과해 타이틀·메뉴까지 확인했고 사용자가 작동을 확인했습니다. 이번 게시 과정에서는 서명·코어·대응 소스와 회귀검사를 다시 확인했습니다.
 
-**v0.86은 전체 게임 완주 검수를 마친 최종판이 아닙니다.** 일부 배경·소품·보존 지정 이미지의 일본어는 유지합니다. 영상 내부 문구 전체를 다시 그리는 작업은 보류되어 있으며, 사용이 확인되지 않은 구형 문구는 그대로 두었습니다. 최신 v0.86의 Android 재시험·Xbox 실기 실행·전체 플레이 검수는 완료되지 않았습니다.
+**v0.861은 전체 게임 완주 검수를 마친 최종판이 아닙니다.** 일부 배경·소품·보존 지정 이미지의 일본어는 유지합니다. 영상 내부 문구 전체를 다시 그리는 작업은 보류되어 있으며, 사용이 확인되지 않은 구형 문구는 그대로 두었습니다. 최신 v0.861의 Android 재시험·Xbox 실기 실행·전체 플레이 검수는 완료되지 않았습니다.
 
 ## SHA-256
 
 | 이미지 | 크기(bytes) | SHA-256 |
 | --- | ---: | --- |
 | 일본판 원본 전체 ISO | 7,825,162,240 | `4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047` |
-| v0.86 패치 결과 XISO | 2,482,765,824 | `f3ece767b380bdf90cdb46a56016e3f9ce76472719d95c9a9143b4e5d15fc0be` |
+| v0.861 패치 결과 XISO | 2,482,765,824 | `2f6fbaa987c19ed64c8d9d7228d0aebaba660fc51aef1e5780086c551687ab82` |
 
 EXE·APK·차분·소스 ZIP의 값은 [docs/HASHES.md](docs/HASHES.md)와 [SHA256SUMS.txt](SHA256SUMS.txt)에 있습니다.
 
 ## 패처 소스 실행·빌드
 
-Python3.10이상에서 사용할 수 있습니다. 릴리스의 `Rent-A-Hero-No1-Kr-patch-data-v0.86.zip`을 받아 **압축을 풀지 말고** `patcher/patch-data.zip`으로 저장합니다.
+Python3.10이상에서 사용할 수 있습니다. 릴리스의 `Rent-A-Hero-No1-Kr-patch-data-v0.861.zip`을 받아 **압축을 풀지 말고** `patcher/patch-data.zip`으로 저장합니다.
 
 ```powershell
 python patcher/patcher.py
