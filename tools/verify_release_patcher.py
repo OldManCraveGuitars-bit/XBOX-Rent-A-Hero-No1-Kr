@@ -7,11 +7,11 @@ from engine import Disc,PatchError,apply,layout
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--source',type=Path,required=True);args=ap.parse_args()
-    source=args.source.resolve();data=ROOT/'patcher/patch-data.zip';exe=ROOT/'dist/Rent-A-Hero-No1-Kr-Patcher-v0.851.exe'
+    source=args.source.resolve();data=ROOT/'patcher/patch-data.zip';exe=ROOT/'dist/Rent-A-Hero-No1-Kr-Patcher-v0.86.exe'
     temp=ROOT/'dist/verification-temp';assert not temp.exists();temp.mkdir()
     with zipfile.ZipFile(data) as z:metadata=json.loads(z.read('manifest.json'));descriptor=bytearray(z.read('descriptor.bin'))
     expected=json.loads((ROOT/'docs/verification/patch-data.json').read_text(encoding='utf8'))
-    report=dict(version='v0.851',frozen_executable=True,tests=[],runs=[],executable_sha256=hashlib.sha256(exe.read_bytes()).hexdigest(),patch_bundle_sha256=hashlib.sha256(data.read_bytes()).hexdigest())
+    report=dict(version='v0.86',frozen_executable=True,tests=[],runs=[],executable_sha256=hashlib.sha256(exe.read_bytes()).hexdigest(),patch_bundle_sha256=hashlib.sha256(data.read_bytes()).hexdigest())
     startup=subprocess.STARTUPINFO();startup.dwFlags|=subprocess.STARTF_USESHOWWINDOW;startup.wShowWindow=0
     try:
         invalid=temp/'invalid.iso';invalid.write_bytes(bytes(128));destination=temp/'must-not-exist.iso'
@@ -37,7 +37,7 @@ def main():
             output=temp/(kind+'-result.iso');result=temp/(kind+'.json')
             p=subprocess.run([str(exe),'--source',str(input_path),'--output',str(output),'--report',str(result)],startupinfo=startup,timeout=1200)
             assert p.returncode==0,(kind,result.read_text(encoding='utf8'))
-            r=json.loads(result.read_text(encoding='utf8'));assert r['target_sha256']==metadata['target_sha256'] and r['size']==metadata['target_size'] and r['source_files_verified']==1451 and r['patch_files_verified']==111 and r['source_preserved']
+            r=json.loads(result.read_text(encoding='utf8'));assert r['target_sha256']==metadata['target_sha256'] and r['size']==metadata['target_size'] and r['source_files_verified']==1451 and r['patch_files_verified']==len(metadata['patches']) and r['source_preserved']
             r.pop('output');r['input_kind']=kind;report['runs'].append(r)
             print(kind,'EXE output SHA256:',r['target_sha256'],flush=True)
             assert output.resolve().parent==temp.resolve();output.unlink()
