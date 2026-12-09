@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "iso_sha256": "4a934d87216f461b1b3b0a7f9b7a480c226bd080e4b4dca0f33db3ea5accc0d7",
+  "xbe_sha256": "d3ab5f25189a1888b29740805b0726c0ac809f95a859f4081f33e4cd1d8866d8",
+  "changed_xbe_bytes": 24,
+  "only_four_arrow_operands_and_section_digests_changed": true,
+  "changed_files": [
+    {
+      "file": "DEFAULT.XBE",
+      "previous_sha256": "f69d3bd1c4dc054c68d887901cbd7333e093f8a1e7a407bc5b1e344b15dd407d",
+      "sha256": "d3ab5f25189a1888b29740805b0726c0ac809f95a859f4081f33e4cd1d8866d8",
+      "previous_size": 4888073,
+      "size": 4888073
+    },
+    {
+      "file": "itembox_window.nj",
+      "previous_sha256": "a44d6781aa1d5f40bdf7c1a08506dc71b55817d01c77f4c15180f89e66a92453",
+      "sha256": "87912a90dc2be9be499bc24c712faab0173b95df976de0bdded89a022061263c",
+      "previous_size": 45468,
+      "size": 56504
+    }
+  ],
+  "unchanged_files": 1449,
+  "font_and_song_payload_byte_exact": true,
+  "all_other_images_atlases_audio_movies_dialogue_and_menu_files_byte_exact": true
+}

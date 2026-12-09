@@ -7,11 +7,11 @@ from engine import Disc,PatchError,apply,layout
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--source',type=Path,required=True);args=ap.parse_args()
-    source=args.source.resolve();data=ROOT/'patcher/patch-data.zip';exe=ROOT/'dist/Rent-A-Hero-No1-Kr-Patcher-v0.861.exe'
+    source=args.source.resolve();data=ROOT/'patcher/patch-data.zip';exe=ROOT/'dist/Rent-A-Hero-No1-Kr-Patcher-v0.87.exe'
     temp=ROOT/'dist/verification-temp';assert not temp.exists();temp.mkdir()
     with zipfile.ZipFile(data) as z:metadata=json.loads(z.read('manifest.json'));descriptor=bytearray(z.read('descriptor.bin'))
     expected=json.loads((ROOT/'docs/verification/patch-data.json').read_text(encoding='utf8'))
-    report=dict(version='v0.861',frozen_executable=True,tests=[],runs=[],executable_sha256=hashlib.sha256(exe.read_bytes()).hexdigest(),patch_bundle_sha256=hashlib.sha256(data.read_bytes()).hexdigest())
+    report=dict(version='v0.87',frozen_executable=True,tests=[],runs=[],executable_sha256=hashlib.sha256(exe.read_bytes()).hexdigest(),patch_bundle_sha256=hashlib.sha256(data.read_bytes()).hexdigest())
     startup=subprocess.STARTUPINFO();startup.dwFlags|=subprocess.STARTF_USESHOWWINDOW;startup.wShowWindow=0
     try:
         invalid=temp/'invalid.iso';invalid.write_bytes(bytes(128));destination=temp/'must-not-exist.iso'

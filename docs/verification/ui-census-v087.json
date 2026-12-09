@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "original_planar_groups_visually_reviewed": 327,
+  "source_files_reviewed": 42,
+  "new_live_ui_omissions": [
+    "あずける",
+    "とりだす",
+    "こうかん",
+    "すてる",
+    "せいとん"
+  ],
+  "new_korean_captions": [
+    "맡기기",
+    "꺼내기",
+    "교환",
+    "버리기",
+    "정렬"
+  ],
+  "source_strokes_accounted_for": 28,
+  "active_nj_filename_reference": "0x9c118",
+  "native_script_entry": "0x9c073",
+  "all_other_recognized_japanese_ui_captions_already_in_translation_builds": true,
+  "english_headers_preserved": true,
+  "unused_compatibility_resources_not_claimed_as_live_ui": [
+    "VM_SELECT_SAVE_LOAD.nj",
+    "MENU.PVR",
+    "PC_ICON.PVR",
+    "0GDTEX.PVR"
+  ],
+  "preserved_world_prop_and_user_designated_images_unchanged": true,
+  "whole_game_playthrough": false
+}

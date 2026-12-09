@@ -1,6 +1,6 @@
 # Android용 개조 hakuX APK
 
-이 릴리스에 첨부한 APK는 **hakuX v1.3.0 기반 비공식 Integrated QA2**입니다. 게임 패치 버전은 v0.861이며, APK 자체 버전은 `1.3.0-integrated-qa2-rentfix` / versionCode `11`입니다.
+이 릴리스에 첨부한 APK는 **hakuX v1.3.0 기반 비공식 Integrated QA2**입니다. 게임 패치 버전은 v0.87이며, APK 자체 버전은 `1.3.0-integrated-qa2-rentfix` / versionCode `11`입니다.
 
 | 항목 | 내용 |
 | --- | --- |

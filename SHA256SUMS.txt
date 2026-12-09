@@ -1,4 +1,4 @@
-db6e8a29ad46d277dd410a7ac4830f244ddb5846b3f7d6d9ca31fcc5936feb3e  Rent-A-Hero-No1-Kr-Patcher-v0.861.exe
-be6d038e73f83ceca8cbe4b8c134b51c512289ffd2b8db4bfdb414411e5b338e  Rent-A-Hero-No1-Kr-patch-data-v0.861.zip
+1a7557d83d29bd713dce66a1be8cc86250103656f965ce3e7ad33b898401d01a  Rent-A-Hero-No1-Kr-Patcher-v0.87.exe
+2a0c8546d734117102ce5e3e13bb6d6b1104cba39b99954e6c99089962cdc91f  Rent-A-Hero-No1-Kr-patch-data-v0.87.zip
 b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09  hakuX-Integrated-QA2-RentHero-20261202.apk
 c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5  hakuX-Integrated-QA2-RentHero-source-20261202.zip

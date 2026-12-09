@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "captions_checked": 30,
+  "parent_groups_checked": 26,
+  "files_checked": 7,
+  "groups": [
+    {
+      "family": "shop",
+      "file": "renta_seca_shop.nj",
+      "parent": "0x9c",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "renta_seca_shop.nj",
+      "parent": "0xde8",
+      "source_strokes": 10,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "renta_bank_atm.nj",
+      "parent": "0x1e0",
+      "source_strokes": 3,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "renta_bank_atm.nj",
+      "parent": "0x11f8",
+      "source_strokes": 8,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "renta_bank_atm.nj",
+      "parent": "0x273c",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "itembox_window.nj",
+      "parent": "0x32a0",
+      "source_strokes": 6,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "itembox_window.nj",
+      "parent": "0x1f4c",
+      "source_strokes": 9,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "itembox_window.nj",
+      "parent": "0x68d4",
+      "source_strokes": 5,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "itembox_window.nj",
+      "parent": "0x5a24",
+      "source_strokes": 3,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "shop",
+      "file": "itembox_window.nj",
+      "parent": "0x4968",
+      "source_strokes": 5,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_L_cream_1.nj",
+      "parent": "0x4920",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_L_cream_1.nj",
+      "parent": "0x5070",
+      "source_strokes": 7,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_L_cream_1.nj",
+      "parent": "0x5984",
+      "source_strokes": 10,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_L_cream_1.nj",
+      "parent": "0x6664",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_R_cream_1.nj",
+      "parent": "0x4920",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_R_cream_1.nj",
+      "parent": "0x5070",
+      "source_strokes": 7,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_R_cream_1.nj",
+      "parent": "0x5984",
+      "source_strokes": 10,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_MENU_R_cream_1.nj",
+      "parent": "0x6664",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_01_cream_1.nj",
+      "parent": "0x48fc",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_01_cream_1.nj",
+      "parent": "0x504c",
+      "source_strokes": 7,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_01_cream_1.nj",
+      "parent": "0x5960",
+      "source_strokes": 10,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_01_cream_1.nj",
+      "parent": "0x6640",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_02_cream_1.nj",
+      "parent": "0x48fc",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_02_cream_1.nj",
+      "parent": "0x504c",
+      "source_strokes": 7,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_02_cream_1.nj",
+      "parent": "0x5960",
+      "source_strokes": 10,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    },
+    {
+      "family": "seca-os",
+      "file": "CREAM_START_02_cream_1.nj",
+      "parent": "0x6640",
+      "source_strokes": 4,
+      "all_accounted_for": true,
+      "only_replaced_primaries_visible": true
+    }
+  ]
+}

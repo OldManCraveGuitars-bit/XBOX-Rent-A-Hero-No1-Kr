@@ -42,10 +42,10 @@ def main():
                 if not n['path']:offset=34*2048
                 else:offset=packed_all[n['path']]['offset']
                 assert bytes(n['table'])==disc.read(offset,n['size']),n['path']
-        metadata=dict(version='v0.861',source_files=manifest,patches=patches,target_size=target_size,target_sha256=build['sha256'],patch_format='zlib-compressed XOR; original required',game_images_included=False)
+        metadata=dict(version='v0.87',source_files=manifest,patches=patches,target_size=target_size,target_sha256=build['sha256'],patch_format='zlib-compressed XOR; original required',game_images_included=False)
         z.writestr('manifest.json',json.dumps(metadata,ensure_ascii=False,separators=(',',':')))
     disc.close()
-    proof=dict(version='v0.861',source_size=raw.stat().st_size,source_sha256=sha(raw),target_size=target_size,target_sha256=build['sha256'],source_files=1451,patch_files=len(patches),patch_bundle_size=output.stat().st_size,patch_bundle_sha256=sha(output),game_images_included=False)
+    proof=dict(version='v0.87',source_size=raw.stat().st_size,source_sha256=sha(raw),target_size=target_size,target_sha256=build['sha256'],source_files=1451,patch_files=len(patches),patch_bundle_size=output.stat().st_size,patch_bundle_sha256=sha(output),game_images_included=False)
     (root/'docs/verification/patch-data.json').write_text(json.dumps(proof,indent=2)+'\n',encoding='utf8')
     print(json.dumps(proof,indent=2))
 

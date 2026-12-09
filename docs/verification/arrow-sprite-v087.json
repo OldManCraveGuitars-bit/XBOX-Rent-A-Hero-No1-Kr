@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "xbe_sha256": "d3ab5f25189a1888b29740805b0726c0ac809f95a859f4081f33e4cd1d8866d8",
+  "native_draw_cases": 16,
+  "filter_cases": 256,
+  "original_green_bleed_cases": 192,
+  "fixed_green_bleed_cases": 0,
+  "measured_bleed_region": "last display row below all visible arrow texels",
+  "all_visible_arrow_rows_pixel_identical": true,
+  "only_transparent_last_row_excluded": true,
+  "positions_depth_flags_and_animation_code_unchanged": true,
+  "shared_atlas_and_all_other_icon_pixels_untouched": true,
+  "functions": [
+    "0x88c73",
+    "0x88cd9"
+  ],
+  "patches": [
+    {
+      "site": 560247,
+      "original": 232,
+      "replacement": 231
+    },
+    {
+      "site": 560280,
+      "original": 16,
+      "replacement": 15
+    },
+    {
+      "site": 560359,
+      "original": 232,
+      "replacement": 231
+    },
+    {
+      "site": 560392,
+      "original": 16,
+      "replacement": 15
+    }
+  ]
+}
