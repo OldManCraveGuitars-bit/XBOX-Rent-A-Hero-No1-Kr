@@ -8,7 +8,7 @@ $patcherPreviousPythonPath = $env:PYTHONPATH
 try {
     $env:PYTHONPATH = Join-Path $releaseRoot 'patcher'
     & $Python -m PyInstaller --noconfirm --clean --onefile --windowed `
-        --name 'Rent-A-Hero-No1-Kr-Patcher-v0.87' `
+        --name 'Rent-A-Hero-No1-Kr-Patcher-v0.88' `
         --add-data "$dataPath;." --paths (Join-Path $releaseRoot 'patcher') `
         --distpath (Join-Path $releaseRoot 'dist') `
         --workpath (Join-Path $releaseRoot 'build\pyinstaller') `

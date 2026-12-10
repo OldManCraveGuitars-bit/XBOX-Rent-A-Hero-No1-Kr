@@ -1,0 +1,3577 @@
+{
+  "passed": true,
+  "original_xbe_sha256": "4931e2399543357fc5f024e9fbcf6f1abcb3253584337bb975e191c25cba4a26",
+  "current_xbe_sha256": "5b4ca18ade562a0562dbebc3a781e3d38d031d53a51eee8952ae56233cf3e271",
+  "registered_entries_byte_verified": 2244,
+  "registered_entries_without_japanese": 2244,
+  "native_control_families_scanned": [
+    "0x8200",
+    "0x8400",
+    "0x8600",
+    "0x8800",
+    "0x8a00",
+    "0x8c00",
+    "0x8e00",
+    "0x9000",
+    "0x9200",
+    "0x9400",
+    "0x9600",
+    "0x9800",
+    "0xa000",
+    "0xa200",
+    "0xa400",
+    "0xa600",
+    "0xc000"
+  ],
+  "control_constants_independently_matched_to_native_dispatcher": true,
+  "raw_scan_sections": [
+    ".rdata",
+    ".data"
+  ],
+  "raw_unregistered_candidate_runs": 415,
+  "candidate_categories": {
+    "nontext-binary": 138,
+    "previously-reviewed-binary": 39,
+    "previously-reviewed-unreferenced-japanese": 162,
+    "previously-reviewed-font-map": 1,
+    "preserved-internal-quest-label": 1,
+    "intentional-keyboard": 50,
+    "translated-name-ui": 17,
+    "preserved-dreamcast-vmu": 1,
+    "previously-reviewed-translated-duplicate": 6
+  },
+  "indexed_pool_candidates_checked": 77,
+  "uncovered_indexed_strings": [],
+  "unresolved_new_raw_candidates": [],
+  "newly_translated_unique_strings": 7,
+  "new_strings": [
+    {
+      "id": "XBE/bomb-disarm:000",
+      "source": "{8201}最初のロック解除に成功した{8200}{END}",
+      "translation": "{8201}첫 번째 잠금을 해제했다{8200}{END}"
+    },
+    {
+      "id": "XBE/bomb-disarm:001",
+      "source": "{8201}ふたつめのロック解除に成功した{8200}{END}",
+      "translation": "{8201}두 번째 잠금을 해제했다{8200}{END}"
+    },
+    {
+      "id": "XBE/bomb-disarm:002",
+      "source": "{8201}みっつめのロック解除に成功した{8200}{END}",
+      "translation": "{8201}세 번째 잠금을 해제했다{8200}{END}"
+    },
+    {
+      "id": "XBE/bomb-disarm:003",
+      "source": "{8201}最後のロック解除に成功した{8200}{END}",
+      "translation": "{8201}마지막 잠금을 해제했다{8200}{END}"
+    },
+    {
+      "id": "XBE/bomb-disarm:004",
+      "source": "{8201}一発勝負…\n心して同じ色のボタンを押そう{8200}{END}",
+      "translation": "{8201}기회는 한 번…\n같은 색 버튼을 신중히 누르자{8200}{END}"
+    },
+    {
+      "id": "XBE/system-diagnostic:000",
+      "source": "メッセージウィンドウのオープンが二回連続でされました{8003}{END}",
+      "translation": "메시지 창을 연속으로 두 번 열었습니다.{8003}{END}"
+    },
+    {
+      "id": "XBE/system-diagnostic:001",
+      "source": "ＳＥのハンドル取得に失敗しました{8003}{END}",
+      "translation": "효과음 핸들을 얻지 못했습니다.{8003}{END}"
+    }
+  ],
+  "prior_usage_unconfirmed_161_preserved": true,
+  "mini_game_artwork_checked": [
+    "BOMB.PVR",
+    "RESCUE.PVR"
+  ],
+  "mini_game_artwork_contains_no_japanese_captions": true,
+  "world_art_and_user_preserved_images_excluded": true,
+  "movies_excluded_per_user": true,
+  "whole_game_playthrough": false,
+  "whole_game_reachability_proven": false,
+  "game_files_written": false,
+  "candidates": [
+    {
+      "address": 1389760,
+      "end": 1389774,
+      "source": "　殴　害　咳{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic rdata patterns; no prose or text pool; retained",
+      "typed_references": [
+        {
+          "target": 1389772,
+          "site": 682617,
+          "instruction": "fcomp dword ptr [0x1534cc]"
+        },
+        {
+          "target": 1389768,
+          "site": 682654,
+          "instruction": "fld dword ptr [0x1534c8]"
+        },
+        {
+          "target": 1389764,
+          "site": 682678,
+          "instruction": "fcomp dword ptr [0x1534c4]"
+        },
+        {
+          "target": 1389760,
+          "site": 682739,
+          "instruction": "fcomp dword ptr [0x1534c0]"
+        }
+      ]
+    },
+    {
+      "address": 1484766,
+      "end": 1484798,
+      "source": "　　升¬　＠〒　¬。て　2茜　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1485312,
+      "end": 1485326,
+      "source": "　　拙0　虚{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1487928,
+      "end": 1487938,
+      "source": "{8854}察」笈{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Three identical binary blocks; matching short patterns are not natural-language strings",
+      "typed_references": []
+    },
+    {
+      "address": 1491372,
+      "end": 1491392,
+      "source": "Ｚ単Ι{C0B0}単ン・単±{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Three identical binary blocks; matching short patterns are not natural-language strings",
+      "typed_references": []
+    },
+    {
+      "address": 1494276,
+      "end": 1494300,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1494468,
+      "end": 1494492,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1494660,
+      "end": 1494684,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1494852,
+      "end": 1494876,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1494894,
+      "end": 1494938,
+      "source": "：　　　　　　　　　　　∪　て⊥　茜0　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1495044,
+      "end": 1495068,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1495236,
+      "end": 1495260,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1495428,
+      "end": 1495452,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1495620,
+      "end": 1495644,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1495662,
+      "end": 1495706,
+      "source": "：　　　　　　　　　　　∪　て⊥　茜0　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1495812,
+      "end": 1495836,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1496004,
+      "end": 1496028,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1496196,
+      "end": 1496220,
+      "source": "谷{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1496388,
+      "end": 1496412,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1515790,
+      "end": 1515822,
+      "source": "　　升¬　＠〒　¬。て　2茜　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1516336,
+      "end": 1516350,
+      "source": "　　拙0　虚{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1518952,
+      "end": 1518962,
+      "source": "{8854}察」笈{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Three identical binary blocks; matching short patterns are not natural-language strings",
+      "typed_references": []
+    },
+    {
+      "address": 1522396,
+      "end": 1522416,
+      "source": "Ｚ単Ι{C0B0}単ン・単±{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Three identical binary blocks; matching short patterns are not natural-language strings",
+      "typed_references": []
+    },
+    {
+      "address": 1525300,
+      "end": 1525324,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1525492,
+      "end": 1525516,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1525684,
+      "end": 1525708,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1525876,
+      "end": 1525900,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1525918,
+      "end": 1525962,
+      "source": "：　　　　　　　　　　　∪　て⊥　茜0　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1526068,
+      "end": 1526092,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1526260,
+      "end": 1526284,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1526452,
+      "end": 1526476,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1526644,
+      "end": 1526668,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1526686,
+      "end": 1526730,
+      "source": "：　　　　　　　　　　　∪　て⊥　茜0　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1526836,
+      "end": 1526860,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1527028,
+      "end": 1527052,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1527220,
+      "end": 1527244,
+      "source": "谷{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1527412,
+      "end": 1527436,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1546814,
+      "end": 1546846,
+      "source": "　　升¬　＠〒　¬。て　2茜　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1547360,
+      "end": 1547374,
+      "source": "　　拙0　虚{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1549976,
+      "end": 1549986,
+      "source": "{8854}察」笈{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Three identical binary blocks; matching short patterns are not natural-language strings",
+      "typed_references": []
+    },
+    {
+      "address": 1553420,
+      "end": 1553440,
+      "source": "Ｚ単Ι{C0B0}単ン・単±{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Three identical binary blocks; matching short patterns are not natural-language strings",
+      "typed_references": []
+    },
+    {
+      "address": 1556324,
+      "end": 1556348,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1556516,
+      "end": 1556540,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1556708,
+      "end": 1556732,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1556900,
+      "end": 1556924,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1556942,
+      "end": 1556986,
+      "source": "：　　　　　　　　　　　∪　て⊥　茜0　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1557092,
+      "end": 1557116,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1557284,
+      "end": 1557308,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1557476,
+      "end": 1557500,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1557668,
+      "end": 1557692,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1557710,
+      "end": 1557754,
+      "source": "：　　　　　　　　　　　∪　て⊥　茜0　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1557860,
+      "end": 1557884,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1558052,
+      "end": 1558076,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1558244,
+      "end": 1558268,
+      "source": "谷{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1558436,
+      "end": 1558460,
+      "source": "だ{8200}　∧{8203}　【{840C}¬【見{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1629792,
+      "end": 1629818,
+      "source": "　　　ゆ　ゆ　т　ゆ　茜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1629914,
+      "end": 1630082,
+      "source": "　　３　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　{C1C0}　コ　{C160}　コ{C000}　　ε　　　　　　　　　　　　　　　　　　　　　　　　　{C0A0}　{C120}　{C0A0}　{C0E0}{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1630560,
+      "end": 1630658,
+      "source": "{C000}　　У　て　Ν　て　{C090}　　　の　α　{C120}　α　{C198}　　　う　ｐ　　　Л　　{C000}　　ゆ　{C1A0}　ゆ　{C1A0}　ε{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1630824,
+      "end": 1630874,
+      "source": "　　　う　荏　{C128}　荏　{C170}　　　う　庵　ャ　庵　ε{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1630944,
+      "end": 1630970,
+      "source": "　　　Л　尉　{C100}　尉　З{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1638572,
+      "end": 1639252,
+      "source": "　　　　　　4　　　　　濱＾1　◯＾3　７＾7　　　ゞ　Ｎ＾　　　　だ　：{8580}00　　。せだ　て9＾゛　　　　　　5　　　4：9　！　　　〉　！　　　▼　！　　　゛　〃　　　−　〃　　　⊆　〃　　　ｒ　￣　　　あ　￣　　　が　￣　　　け　￣　　　0　￥　　　　　　　ざ＾1　て＾3　の＾7　　　ゞ　ま＾3　ε＾3　ゎ＾3　タ＾3　ェ＾3　ニ＾3　コ＾3　プ＾3　ャ＾3　ワ＾3　Ε＾3　Ρ＾　　　　→　：{8580}00　　。▲→　て゛・゛　　　　　　6　　　＼ゞ・　−　　　ゝ　｀　　　0　＄　　　　　　　違＾1　鰯＾3　飲＾7　　　ゞ　鵜＾3　液＾3　噂＾4　厩＾3　栄＾　　　　［　　{8400}00　　0””　2　、　　　　　苛＾1　牙＾7　　　3　駕＾　　　　¢　　{8580}00　　。′¢　に゛7{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1639252,
+      "end": 1639352,
+      "source": "　　　　　　・　　　　　嚇＾1　閣＾3　掛＾7　　　ゞ　轄＾　　　　１　　{8580}00　　。♯１　に゛7{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1639352,
+      "end": 1639424,
+      "source": "　　　　　　緩＾1　館＾3　眼＾　　　　′　　{8580}00　　。∞′　に゛7{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1640020,
+      "end": 1640108,
+      "source": "：々≫　びゝ7　　　　逆　々〜ろ9　　ゝ逆　0〜‥ら9　　ゝ逆　1‥〉び9　　ゝ逆　“{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1641058,
+      "end": 1641316,
+      "source": "{8502}02　　〜　ＮＮ　　｀　　　　　二＾5　妊＾7　　　ゞ　猫＾　　　　−　ゞ{8580}00　　。『−　て／゛゛　　　　　　？　　　4：．ゞ1　÷　　　　　煤＾1　泊＾3　漠＾7　　　ゞ　畠＾3　反＾4　鳩＾5　隼＾　　　　ざ　　{8580}00　　。がざ　　　：　　　ゝ7　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1641316,
+      "end": 1641356,
+      "source": "　　　　　；゛ゞ　逆　7　00ヾゞや8{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1642982,
+      "end": 1643024,
+      "source": "＾　　　　け　　{8580}00　　。がけ　に゛7{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1648540,
+      "end": 1648588,
+      "source": "＝Ｉお　ア¢7　　　　逆　Ｓｃ。゛　　¢に　ｂ{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1648704,
+      "end": 1648756,
+      "source": "＝Ｉざ　　ＲＶ、．　　¢渥　0ｋｏ。ヾ：　¢茜　ｕ{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1648804,
+      "end": 1648856,
+      "source": "＝Ｉぜ　　ＶＹ。0　　¢茜　0ｌｐ、＿{C000}　¢茜　ｐ{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1651178,
+      "end": 1651756,
+      "source": "　い升ｂｂ￥　　{8D80}00　　，；‘　ひ゛2　　察　　＝　　{8D80}00　　，；〕　ぱ／＾：　て　逆〉　0{8580}00　　・？’　よゝ．　　　　　？ゞ］　0{8580}00　　゛｀）　や゛、　　　　　〈　0{8580}00　　、，］　を〉、　　　　茜，ゞ”　　{8580}00　　，・”　イゝ9　　察　逆〃　　{8580}00　　8、〃　49　　　　　　』　　{8580}00　　8。』　ぬ・¨　　　　　’　　{8580}00　　：゛’　に〆・　　駕　逆―　　{8580}00　　、．―　4ゝ9　　　　　’　　{8580}00　　，：’　ぬ！．　　て　　」　　{8F80}02　　￣々」　蟹ゝ．　　　　　・　／　｜　　{8580}00　　．；｜　5。1　　　　　＼　　{8580}00　　。．＼　4。0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1652270,
+      "end": 1652444,
+      "source": "　　　8。〃　491　　　　　／　　{8580}00　　．？／　4゛・　　　　　｝　　{8D80}00　　；゛｝　゛ゝ。　　　　　｝　て{8D80}00　　゛／。　　　　　〉　　{8580}00　　´￣〉　或゛ゞ{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1653462,
+      "end": 1653504,
+      "source": "律　逆0　。　づ　（ゞ（ゝ。゜｜　旭゛；{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1653504,
+      "end": 1653616,
+      "source": "　　　　．｀‥　葦ゝ［　　　　　｜　　{8580}00　　，；／　に・9　　　　　。；〜　に゛　　　　　　。；／　に゛8{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1653616,
+      "end": 1654000,
+      "source": "　　　　：゜‥　に＾《　　　　　）　1{8580}00　　！´’　4゛0　　　　　“　1{8580}00　　・？‖　4゛　　　　　　×　⇔{8580}00　　7、』　492　　　　　　？゜4　　　9　　0ヽゞ42　　9　　1―＼40　　9　　？　゜　　　―　゜　　　》　1{8580}00　　´＿｝　4ゝ0　　　　　：゜〕　ゎゝ・　　逆　　ね・』　　　　　？　？　づ　´ヾ〕　ね゛〈　　　　　『　1{8580}00　　！´｝　に゛　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1654000,
+      "end": 1654040,
+      "source": "　　　　　ゞ〆ぬ　　　゛　00〜‥に　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1654046,
+      "end": 1654104,
+      "source": "0♣　1{8580}00　　＿ゝ÷　　‐〜ぬ　　　゛　00（〕に　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1654110,
+      "end": 1654172,
+      "source": "0ゝゞ‡　1{8580}00　　￣ヾ∬　　―＼ぬ　　　゛　00”〔に　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1654172,
+      "end": 1654212,
+      "source": "　゛　01》『ぬ　　　゛　02＝＞に　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1654672,
+      "end": 1654800,
+      "source": "　々　　〜　　{8580}00　　7，―　4゛0逆　々　　。；‥　4ゝ0{C000}　々　　』　　{8580}00　　！＿》　ひ゛0　　　　　゛＿―　ひ゛0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1655066,
+      "end": 1655204,
+      "source": "単　逆会　1　喪0〉　　{8580}0　逆　：ゝ］　べ・；　　　　　9，〜　。・　　　　　　：！〕　、゛0　　　　　）　　{8580}00　　．；’　、・　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1655270,
+      "end": 1655592,
+      "source": "律　逆′　　{8580}03逆　）《′　茜＾！　　　　　会　逆　）　　　　　′　逆{8580}03逆　∞　○　　{8580}03逆　〆（○　茜＾ゞ　　　　　　（《茜ゞ　　・　0〆　　　　　（　　　　　○　逆{8580}03逆　＊　∧　　{8580}03逆　〆＼∧　茜9？　　　　　　〔《茜！　　9　00≦£茜〔　　ゝ　0〆　　　　　〔　　　　　≦　　　　　9，〃　49　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1656054,
+      "end": 1656184,
+      "source": "　｀￣［　ぬ゛。　　　　　］　　{8580}00　　？゜〜　？゜‘　の・、　　　　　×　　{8580}00　　￣ヾ］　は゛・　　　　　´￣〕　に゛0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1656688,
+      "end": 1656808,
+      "source": "　　　　2△▽に＋茜　ゝ逆0▲ゞ▲ゝ◆　0{8580}001　｛》☆　ぽゝー　　　　逆》ゞ》ゝ￥　2{8580}00　　；［♂　　！〆　　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1657866,
+      "end": 1657884,
+      "source": "　　逆　ゝ“ね7{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1657884,
+      "end": 1657952,
+      "source": "…゛　　ゝゝ”　　{8580}03逆　：！‥　］　　{8580}03逆　´＾）　に＾0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1658184,
+      "end": 1658260,
+      "source": "澤澤６1６　　　づ　！゜｝　斡゛！　　　　　、，〜　。・　逆　　　　。・　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1659174,
+      "end": 1659308,
+      "source": "律　茜7ゞ〉　　{8F80}02　　゜´〉　：・　　　　　　´坑　　　　ひゝ＾　　ｧ　逆・；”　扱゛：　　　　　″　　{8580}00　　´¨−　斡゛：{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1659308,
+      "end": 1659352,
+      "source": "　　　　　’”扱ゞ　　ゝ　0：゜）　に＾「{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1659676,
+      "end": 1659776,
+      "source": "＆　0{8580}001　］《¢　に〉゛　　　　逆〉ゝ〇　　{8580}00　　、，¨　〃　　{8580}00　　、，゛　4＾0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1660480,
+      "end": 1660552,
+      "source": "゜ゝ￣ゞー〜【　葦ゝゞ：　　　　．；”　ぬ・．　　　　　，；〜　ど・7{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1660552,
+      "end": 1661008,
+      "source": "　　　　ひ＾〉　　　　　、・2　　　　　゛｀］　ひゝ・　　　　　。：〜　‘　　{8580}00　　！゜‖　4・　　　　　　“　　{8580}00　　．？…　ぬ・］　　　　　《　　{8580}00　　．；《　】　　{8580}00　　？゜】　ぬゝ・　　　　　：！’　ど97　　　　　；｀’　ね・，　　　　　¨ヾ］　？´（　ぬ・！　　　　　＼　　{8580}00　　．：―　5・　　　　　　゛｀‥　4・0　　　　　。・0　　　　　斡・：　　　　　¨＿’　；゜’　斡ゝ［　　　　　ぬ97　　　　　。！〜　に・8{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1661808,
+      "end": 1662044,
+      "source": "゛』※　んゝ，　　　　逆　』≦ら，　　ゝ逆　0≦″び，　　ゝ逆　′　』』‘゛．〆〉　…／0　　　　　』　0{8580}00　　…〉0　　　　　；｀｝　びヾ，　　　　　゜＾−　ぶ／・　　駕　　＜　　{8580}00　　＾ゞ”　み／ー　　　　　！￣》　旭゛ゞ{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1662522,
+      "end": 1662568,
+      "source": "　　　．！‘　ぬ゛8　　　　　；゛’　に゛8{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1662568,
+      "end": 1662740,
+      "source": "　　　　？゜〃　ぬ・　　　　　　；！｜　に゛、　　　　　´＾”　ひ＾・　　　　　5・。　　　　　゛｀［　！´〕　ぬ゛・　　　　　。＿｜　　￣＿4　　　9　0゛´）　斡・：{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1663132,
+      "end": 1663252,
+      "source": "　　　　　？！ぬ8　　9　00¨＾に1　　9　01ゝゞぬ0　　9　02〇ーに？　　9　03〜‖ぬ、　　9　04’“に0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1664002,
+      "end": 1664060,
+      "source": "て　逆　”＜べ》{C010}⊆ゝ朽　0＜＊！》{C010}¢ゝ逆　1＊◇鮎；{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1664060,
+      "end": 1664164,
+      "source": "…゛　　＜ゝ＊¨×　　{8580}03逆　´＿】　ぬゝ，　　　　　ヾ　　　づ　ヾ0¨ヾ】　ヽ　　　づ　ヽ3ぎ　：{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1664354,
+      "end": 1664416,
+      "source": "　旭゛：　　　　　泉0！　丘{8580}0　逆　！　0{8580}　　逆　葦゛：{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1669052,
+      "end": 1669244,
+      "source": "　　　　訣0〆　　{8580}03逆　6、ゝ　ぬ゛7逆　　　　、月　　　　件0〆　　{8580}03逆　ぬヾ7逆　　　　、倹　　　　［　　{8580}00逆　．？”　にゝ．　　　　　：？〃　旭ゝ；　　　　　．：…　ぬヾ　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1669862,
+      "end": 1669884,
+      "source": "　　　と　7　や＾〜{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1672354,
+      "end": 1672408,
+      "source": "　ぬ゛　　　　　　警0仝　1{8580}　0　　、．￣　に゛　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1673100,
+      "end": 1673112,
+      "source": "○ｒな　が{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1677148,
+      "end": 1677252,
+      "source": "　　　　ヾ　　{8580}00　　8、゛　59　逆　　冒　8、ヾ　49・　　　　　？゛』　ひゝ7　　　　　扱ゝ；{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1677294,
+      "end": 1677380,
+      "source": "　　　？゜〉　、゛―　　惜　　59　逆　　　　8、”　5。　逆　　　　？゛”　にゝ―{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1677380,
+      "end": 1677460,
+      "source": "　惜　茜÷　　{8580}00　　ヽ〃÷　〃゛．　　　´　／　　{8580}00　　。．／　に゛1{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1677622,
+      "end": 1677796,
+      "source": "　　　扱゛　　　　　　．・／　扱ゝ；　　　　　ー　0{8580}00　　8．〆　にヾ9　　　　　・？｜　＾ヽ〉　、／＿　　　　　！¨』　扱ゝゞ　　　　　‥　　{8580}　0　　・？＼　ど！7{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1677796,
+      "end": 1678004,
+      "source": "　　　　’　　{8580}　0　　：；’　ぱ゜？　　　　　：；…　扱・；　　　　　・；’　斡゜？　　　　　‖　　{8580}00　　に゛―　　　　　＾＿”　ぬ！1　　　　　ぱ゜7　　　　　・；＼　…　　{8580}　0　　．・…　4！　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1678004,
+      "end": 1678124,
+      "source": "　　　　；！］　斡゜：　　　　　］　　{8580}　0　　‐　　{8580}00　　9，‐　に゜7　　　　　ぬ゜4　　　　　；！‥　に！7{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1678466,
+      "end": 1678776,
+      "source": "　、゜0　　　　　貢057‐　￣ヾ−　ぱ゜　　　　　　・？／　2！。　　　　　3！。　　　　　．；［　ね！・　　　　　。．‐　2！1　　　　　？゜｜　ひ゜7　　　　　―‖−　4！゛　　　　　、：”　ね！―　　　　　ね／―　　　　　¨ヽ＋　！！。　　　　　・！’　ど9。　　　　　±　　{8580}　0　　￣ヽ〉　ひ゛8{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1678986,
+      "end": 1679296,
+      "source": "　　　。゛　　　　　　∞　　{8D80}00　　．；（　。゛　　　　　　8、仝　、。　　　　　　；゛―　、。0　　　　　、．〃　ひ9、　　　　　〕　　{8580}　0　　ぬ゛3　　　　　5。　　　　　　！¨｝　で9　　　　　　『　　{8580}　0　　｀￣｛　ぱ97　　　　　仝〆〕　ぬ゛　　　　　　9，“　49，　　　　　？゛］　。90{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1679948,
+      "end": 1680160,
+      "source": "仝ー∞　59，　　　　　・！”　ぱ・　　　　　　，；￣　ひ・3　　　　　？´｛　ひ・0　　　　　ぱ・4　　　　　？゜＋　、ゝ　　　　　　〉　　{8D80}00　　00〉　〉　　{8D80}02　　゜￣〉　0´坑　｀Ｎ＾ヽ『　、・　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1680160,
+      "end": 1680328,
+      "source": "　　　　。・￣{C000}　　　　，；”　ぬ90　　　　　，：…　490　　　　　590　　　　　69〇　仝ー】　ぬ9　　　　　　に゛　　　　　　，；’　ぬ・。　　　　　590{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1680700,
+      "end": 1680780,
+      "source": "　　　　々　　{8580}10　　。．々　ゞ　　{8580}00　　89ゞ　5．　逆　　　　ど！1{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1681136,
+      "end": 1681212,
+      "source": "　　0〇嬬　―　」　茜{A408}　0　　　0」　‥´ヾ　　{8580}10　　79ヾ　49　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1681212,
+      "end": 1681268,
+      "source": "　　　　ヾ　　{8580}00　　）　逆{8580}00　　：！）　ゅ¨9{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1681400,
+      "end": 1681540,
+      "source": "00　　。・”　。゛0逆　　　　『　逆{8580}　0　　！´『　ほ¨仝　　　　　。，‥　ねゝ．　　　゛　悪　　　　ε　　8　々　　{8580}00　　ゝ9　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1681704,
+      "end": 1681792,
+      "source": "　{C000}→　　{8D80}00　　？ヾ〒　み／仝　　　　　1　　　　ε　　7　’　逆{8780}00　　、゛0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1682548,
+      "end": 1682672,
+      "source": "　》〔　3{8580}00　　9；〔　れ−9　　　゛　〈　　{8D80}00　　：゛〈　ほ？7　　　　　｝　〃〃《　　{8580}　0　　！゛《　に＾9{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1682740,
+      "end": 1682796,
+      "source": "々々2々　　仝　々　　　〇　　{8702}　2　　：？”　或．；{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1683136,
+      "end": 1683160,
+      "source": "］　逆{8580}00　　ほ・　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1692592,
+      "end": 1692620,
+      "source": "→∋０　をゝ仝　　　　　∋{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1693772,
+      "end": 1693844,
+      "source": "：々±　　々〜ろ9　　ゝ逆　0〜‥ら9　　ゝ逆　1‥〉び9　　ゝ逆　“{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1696612,
+      "end": 1696700,
+      "source": "］｝ｍ　委ゝ〔　　　　逆　｝《偉〔　　ゝ逆　0《「宛〔　　ゝ逆　1「′椅〔　　ゝ逆　］{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1697176,
+      "end": 1697204,
+      "source": "あきゎ　ゎ・，　　　　　が{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1697968,
+      "end": 1698000,
+      "source": "・‐▼　　‐『イ゛：　ゝ逆　』{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1698052,
+      "end": 1698084,
+      "source": "゛｜↑　　｜−イ゛：　ゝ逆　±{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1698628,
+      "end": 1698708,
+      "source": "00逆惜〜　　{8580}00逆　：！―　て゛0　　　　　て＾〉　　　　　；゛々　て・0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1699342,
+      "end": 1699460,
+      "source": "源　茜』　て{8D80}00逆　々ー”　ぬゝー　　　　逆ねゝ，　　　　　Ｘ　⇒{8580}00逆¬）∠Ｔ　璧　0{8580}00逆　＜°濱　ね＾0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1699694,
+      "end": 1699712,
+      "source": "惜　源｛　に＾0{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1701730,
+      "end": 1701760,
+      "source": "匪　茜　＝∞。゛　　〉て0≧{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1703378,
+      "end": 1703408,
+      "source": "匪　茜　”【ね゛　　〉て　≧{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1705510,
+      "end": 1705768,
+      "source": "　茜0？　　　　　　”｛茜？　　0　00♂¢茜？　　0　0距0・　　　　　¨　　　　　”　　　　　｛　　　　　♂　　　　　¢　　　　　許0虚0渠0漁0鋸0休0仇0久0丘0操0掻0灸0泣0汲0球0′　　{8200}　　　　妬0∞　　{8500}　　　　多0を　　{8500}　　　　○　　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1705768,
+      "end": 1705860,
+      "source": "　　　　∩　：{8500}11　　蛾0記0○　：{8500}33　　○　：{8700}33　　○　：{8500}33　　髄0○　：{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1711680,
+      "end": 1711776,
+      "source": "　　　　ほ゛、　　　　　ほ゛¨茜　　　　ぺゝ．　升　　　、，ヽ　ゅ：、　　　　　´¨〕　ゝ・0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1712686,
+      "end": 1712832,
+      "source": "　　茜』　て{8D80}00　　々―”　5ゝー　　　律茜や゛｝〃　逆　茜9　　　つ　∞　　」33　　〇　　{8480}00　　57　逆　　　　‥　　{8480}　0　　45　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1712832,
+      "end": 1713036,
+      "source": "　　　　｜　逆{8580}　0　　／　）　逆{8580}　0　　49　逆　　　　’　／　逆{8580}　0　　、，〇　5。　逆　　　　〇　】　　{8480}　0　　＿ヾ」　4ゝ゛　　源　　ヽ仝」　4ゝ。　　茜　　　ゝ々4　　　4　　0”〕4　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1713848,
+      "end": 1713880,
+      "source": "　　　　ゞ7　逆　　　　や：8{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1714934,
+      "end": 1715008,
+      "source": "て¢　　」33　　」　茜{8580}00　　｀＾〕　8、〇　ほ90逆　　　　ほ。0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1716880,
+      "end": 1716936,
+      "source": "　　　　［　茜{8580}00　　；！＼　糾9´　　　　　゛＾0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1717248,
+      "end": 1717344,
+      "source": "゜ゝ0　　　　茜‥　逆{8D88}00　　ぺゝ＿{C000}　　　　｝　逆{8580}00　　’　　{8D88}　0　　68〇　゛゛0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1717582,
+      "end": 1717626,
+      "source": "　ュ0￣：〇ヤ　　0　レ0〇ル　　0　仝　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1717642,
+      "end": 1717678,
+      "source": "　｀：仝ヤ　　0　仝ル　　0　〇　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1717714,
+      "end": 1717750,
+      "source": "　゛：ゝヤ　　0　ゝル　　0　ー　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Embedded parameter/control records; u16 string scanning starts inside structured numeric data",
+      "typed_references": []
+    },
+    {
+      "address": 1717750,
+      "end": 1717852,
+      "source": "{8511}2　　　゛、ーヤ　　0　ール　　0　｝　：{8780}00　　゜＾〔　…　　」00　　／　　{8480}00　　47　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1718520,
+      "end": 1718796,
+      "source": "ゝ　　凶0　　　○　逆{8580}00　　8、¨　は7．　　　　　仝　源{8580}00　惜9。¨　仝　逆{8580}00　惜、　　　づ　ヾ　源{8580}　0　惜36￣　ひ7．　　　　　ヾ　逆{8580}　0　惜6　　　づ　ヽ　源{8580}　0　惜、，＾　ひ79　　　　　ヽ　逆{8580}　0　惜，湯　　づ　仝　て{8580}00　惜79＿　ど。1{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1718796,
+      "end": 1718864,
+      "source": "　　　　仝　　{8580}00　惜9灯　　づ　〇　源{8580}　0　惜、，仝　5・　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1719756,
+      "end": 1719878,
+      "source": "00　3゜　　{8600}00　　03゜　5　　」　　｜ぴ2　　　°　　{8C00}00　　0‘‘　―ふ2　　　＋　　{8C00}00　　0〔〔　〉　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1719878,
+      "end": 1719902,
+      "source": "{8552}　　　　バ0パ0∞　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1719942,
+      "end": 1720268,
+      "source": "　［　逆{8400}　03　01”　／　逆{8400}　03　［　逆{8400}003　01々　！　01〆　01＼　01‥　｀　01“　＾　‖　逆{8400}　03　〜　逆{8C00}　03　01〃　“　逆{8400}　03　‥　　{8400}　03　〜　　{8600}003　01〜　＼　　{8600}003　ゞ　｜　　{8400}003　．：ゞ　ひ／．　　　　　〉　　{8500}00　　0゛〉　／；゜　逆{8680}00　　、。゜　4。　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1721012,
+      "end": 1721060,
+      "source": "　　　　1・鯛　〕　逆{8580}　0　　゛゜／　ゞ。　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1722288,
+      "end": 1722468,
+      "source": "　々　〃　　0｜　　〜　〜´…　×　茜{A600}　0　　　0×　ゝ´」0で−9　　　　　1　　　　ε　　？　7｀（　れ〆9　　　゛　？゛’　に¨．　　て　　〉　　{8F80}0　　　｀ヽ］　戒／0{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 1722588,
+      "end": 1722640,
+      "source": "’　〉　逆{8580}00　　；゜　　もゝ．　　察　　4¨　{END}",
+      "category": "nontext-binary",
+      "reason": "Nonlinguistic structured geometry/script/parameter patterns; decoded hypotheses are not prose; retained",
+      "typed_references": []
+    },
+    {
+      "address": 2240524,
+      "end": 2240622,
+      "source": "　！―｛＜＊←∠♪ＥＸｑおそばゃィザドボワΜηБУёш　　　これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240622,
+      "end": 2240660,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240660,
+      "end": 2240698,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240698,
+      "end": 2240736,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240736,
+      "end": 2240774,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240774,
+      "end": 2240812,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240812,
+      "end": 2240850,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240850,
+      "end": 2240888,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240888,
+      "end": 2240926,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240926,
+      "end": 2240964,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2240964,
+      "end": 2241002,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241002,
+      "end": 2241040,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241040,
+      "end": 2241078,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241078,
+      "end": 2241116,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241116,
+      "end": 2241154,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241154,
+      "end": 2241192,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241192,
+      "end": 2241230,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241230,
+      "end": 2241268,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241268,
+      "end": 2241306,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241306,
+      "end": 2241344,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241344,
+      "end": 2241382,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241382,
+      "end": 2241420,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241420,
+      "end": 2241458,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241458,
+      "end": 2241496,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241496,
+      "end": 2241534,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241534,
+      "end": 2241572,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2241572,
+      "end": 2241610,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245474,
+      "end": 2245590,
+      "source": "　　　　！―｛＜＊←∠♪ＥＸｑおそばゃィザドボワΜηБУёш穐或威医因鵜雲　　これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245590,
+      "end": 2245628,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245628,
+      "end": 2245666,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245666,
+      "end": 2245704,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245704,
+      "end": 2245742,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245742,
+      "end": 2245780,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245780,
+      "end": 2245818,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245818,
+      "end": 2245856,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245856,
+      "end": 2245894,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245894,
+      "end": 2245932,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245932,
+      "end": 2245970,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2245970,
+      "end": 2246008,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246008,
+      "end": 2246046,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246046,
+      "end": 2246084,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246084,
+      "end": 2246122,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246122,
+      "end": 2246160,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246160,
+      "end": 2246198,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246198,
+      "end": 2246236,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246236,
+      "end": 2246274,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246274,
+      "end": 2246312,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246312,
+      "end": 2246350,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246350,
+      "end": 2246388,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246388,
+      "end": 2246426,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246426,
+      "end": 2246464,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246464,
+      "end": 2246502,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246502,
+      "end": 2246540,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246540,
+      "end": 2246578,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246578,
+      "end": 2246616,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246616,
+      "end": 2246654,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246654,
+      "end": 2246692,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246692,
+      "end": 2246730,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246730,
+      "end": 2246768,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246768,
+      "end": 2246806,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2246806,
+      "end": 2246844,
+      "source": "これはたのまれたものだ\n早く届けよう{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2249126,
+      "end": 2249330,
+      "source": "　いうえおかきこさざしじすせそちつてなのはひびふへまみやらりるわんっゅょアイウオサシスタテドノバパピプムメモラルレンーョＦＮＯデッグ　　　　　　　　　　　　　　　　　　　　　　　　　０１２３４５６７８９{END}",
+      "category": "previously-reviewed-font-map",
+      "reason": "Glyph lookup sequence following rescue.pvr/rescue.pvp filenames; preserve glyph order",
+      "typed_references": []
+    },
+    {
+      "address": 2262374,
+      "end": 2262566,
+      "source": "　　2、｀ヽ仝―（］《』×≧¢＊◆※⊇∧⊥≫Å４ＦＫＯＶｆｍうしどぼゎキソネポヮ♠εАТгр唖鯵按惟遺鰯宇厩栄円塩岡佳茄駕快芥該核顎葛鴨堪歓莞眼嬉汽亀鞠逆窮距匡峡教脅饗極斤禽謹狗躯虞櫛　常駐{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262566,
+      "end": 2262582,
+      "source": "ホームパーティ{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262582,
+      "end": 2262606,
+      "source": "びら配り(きれいな〜){END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262606,
+      "end": 2262616,
+      "source": "現金輸送{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262616,
+      "end": 2262626,
+      "source": "正式採用{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262626,
+      "end": 2262636,
+      "source": "人命救助{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262636,
+      "end": 2262662,
+      "source": "ペット探し〜ボディガード{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262662,
+      "end": 2262672,
+      "source": "銀行強盗{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262672,
+      "end": 2262682,
+      "source": "落盤事故{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262682,
+      "end": 2262692,
+      "source": "アイドル{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262692,
+      "end": 2262704,
+      "source": "不発弾処理{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262704,
+      "end": 2262718,
+      "source": "レンタヒロコ{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262718,
+      "end": 2262740,
+      "source": "サランちゃん行方不明{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262740,
+      "end": 2262750,
+      "source": "武器密輸{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262750,
+      "end": 2262768,
+      "source": "極秘ファイル盗難{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262768,
+      "end": 2262782,
+      "source": "パープリピン{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262782,
+      "end": 2262802,
+      "source": "トマト殺人未遂事件{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262802,
+      "end": 2262812,
+      "source": "兄弟喧嘩{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262828,
+      "end": 2262842,
+      "source": "ウルサラマン{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262842,
+      "end": 2262856,
+      "source": "ＳＥＣＡ襲撃{END}",
+      "category": "preserved-internal-quest-label",
+      "reason": "Unconfirmed internal mission name, part of the retained legacy review",
+      "typed_references": []
+    },
+    {
+      "address": 2262856,
+      "end": 2262882,
+      "source": "ファイナルコンバットアー{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262882,
+      "end": 2262904,
+      "source": "ケント君のラブレター{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262904,
+      "end": 2262914,
+      "source": "古代遺跡{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262914,
+      "end": 2262922,
+      "source": "秘宝石{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262922,
+      "end": 2262936,
+      "source": "セガタの特訓{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262936,
+      "end": 2262956,
+      "source": "ペンギン食堂の出前{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262956,
+      "end": 2262970,
+      "source": "ピザ屋の出前{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2262970,
+      "end": 2263008,
+      "source": "タクシー　マルタ・ケインサックの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263008,
+      "end": 2263042,
+      "source": "タクシー　ハンサ・ムーサーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263042,
+      "end": 2263078,
+      "source": "タクシー　エイミー・ゲンキスの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263078,
+      "end": 2263116,
+      "source": "タクシー　ネイ・ザッケンジャーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263116,
+      "end": 2263152,
+      "source": "タクシー　コットン・ワーザーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263152,
+      "end": 2263188,
+      "source": "タクシー　イーリ・マジリッドの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263188,
+      "end": 2263220,
+      "source": "タクシー　ジュウジ・セキの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263220,
+      "end": 2263252,
+      "source": "タクシー　アカミ・マグロの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263252,
+      "end": 2263284,
+      "source": "タクシー　シスー・フカイの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263284,
+      "end": 2263318,
+      "source": "タクシー　ダーツ・リヨークの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263318,
+      "end": 2263356,
+      "source": "タクシー　アーサー・リッシェルの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263356,
+      "end": 2263392,
+      "source": "タクシー　タガヤス・ハタケバの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263392,
+      "end": 2263432,
+      "source": "タクシー　レイモンド・シンクレアの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263432,
+      "end": 2263470,
+      "source": "タクシー　チョキン・シナサイトの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263470,
+      "end": 2263504,
+      "source": "タクシー　ヨーデル・ハナシの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263504,
+      "end": 2263532,
+      "source": "タクシー　デッサン・ポーズ{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263532,
+      "end": 2263566,
+      "source": "タクシー　レモン・スイートの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263566,
+      "end": 2263600,
+      "source": "タクシー　タップ・チップスの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263600,
+      "end": 2263634,
+      "source": "タクシー　オーサム・コサムの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263634,
+      "end": 2263666,
+      "source": "タクシー　ミナ・バーゲンの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263666,
+      "end": 2263698,
+      "source": "タクシー　モドル・クールの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263698,
+      "end": 2263728,
+      "source": "タクシー　トホ・ゴフンの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263728,
+      "end": 2263764,
+      "source": "タクシー　オニオン・ナッパーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263764,
+      "end": 2263800,
+      "source": "タクシー　アン・タッチャブルの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263800,
+      "end": 2263832,
+      "source": "タクシー　ノート・ブックの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263832,
+      "end": 2263876,
+      "source": "買い物　ニボシ・ミソスープの場合（初級編）{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263876,
+      "end": 2263922,
+      "source": "買い物　ジャスミン・チャシルの場合（中級編）{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263922,
+      "end": 2263962,
+      "source": "買い物　ノート・ブックの場合（上級編）{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2263962,
+      "end": 2264006,
+      "source": "買い物　スコット・ハンセンの場合（初級編）{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264006,
+      "end": 2264050,
+      "source": "買い物　バロン・オブライトの場合（中級編）{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264050,
+      "end": 2264096,
+      "source": "買い物　ジャスミン・チャシルの場合（上級編）{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264096,
+      "end": 2264112,
+      "source": "ヒーローショー{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264112,
+      "end": 2264144,
+      "source": "救急車　ゴール・ドキーンの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264144,
+      "end": 2264178,
+      "source": "救急車　ブラリー・ミチクサの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264178,
+      "end": 2264212,
+      "source": "救急車　ガッソ・リンカーンの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264212,
+      "end": 2264246,
+      "source": "救急車　シャイナ・コネリーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264246,
+      "end": 2264276,
+      "source": "救急車　ミーナ・グリコの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264276,
+      "end": 2264308,
+      "source": "救急車　ハクマイ・ライスの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264308,
+      "end": 2264342,
+      "source": "救急車　トビィ・ウオッシュの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264342,
+      "end": 2264376,
+      "source": "救急車　セシリア・ホーガンの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264376,
+      "end": 2264410,
+      "source": "救急車　ニボシ・ミソスープの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264410,
+      "end": 2264448,
+      "source": "救急車　ウンメイ・エーキーベンの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264448,
+      "end": 2264478,
+      "source": "救急車　サチコ・イトウの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264478,
+      "end": 2264512,
+      "source": "救急車　マルタ・ケンサックの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264512,
+      "end": 2264544,
+      "source": "救急車　ハンサ・ムーサーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264544,
+      "end": 2264580,
+      "source": "救急車　ウエッキー・イコールの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264580,
+      "end": 2264608,
+      "source": "救急車　イネム・リーの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264608,
+      "end": 2264644,
+      "source": "救急車　ケースケ・クワガッタの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264644,
+      "end": 2264676,
+      "source": "救急車　ミハル・ナカオネの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264676,
+      "end": 2264708,
+      "source": "救急車　ポテト・スイートの場合{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264708,
+      "end": 2264718,
+      "source": "新人研修{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264718,
+      "end": 2264732,
+      "source": "フリオ入院中{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264732,
+      "end": 2264746,
+      "source": "フリオいじめ{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264746,
+      "end": 2264758,
+      "source": "フリオ退院{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264758,
+      "end": 2264776,
+      "source": "サランちゃん手術{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264776,
+      "end": 2264794,
+      "source": "インタビュー取材{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264794,
+      "end": 2264804,
+      "source": "お年寄り{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264804,
+      "end": 2264818,
+      "source": "レンタ賞金首{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264818,
+      "end": 2264836,
+      "source": "レンタVSピーチ{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264836,
+      "end": 2264844,
+      "source": "落し物{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264844,
+      "end": 2264856,
+      "source": "セガサの愛{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2264856,
+      "end": 2264872,
+      "source": "ミルキーデート{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2307048,
+      "end": 2307300,
+      "source": "▼　　　　』∃ｆのギメヶΦτЬз亜宛榎回開鞄奇却犬原喉砿唆裁咲皿詞歯治璽辞軸珠従遵徐笑賞乗壌穣触振晋針人水崇生聖戚切　　あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわ　を　んぁぃぅぇぉゃゅょっ　゛゜ー　　{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": [
+        {
+          "target": 2307056,
+          "site": 606889,
+          "instruction": "mov dword ptr [0x2f8dc8], 0x2333f0"
+        },
+        {
+          "target": 2307168,
+          "site": 606899,
+          "instruction": "mov dword ptr [0x2f8dc4], 0x233460"
+        },
+        {
+          "target": 2307064,
+          "site": 612587,
+          "instruction": "movzx ecx, word ptr [0x2333f8]"
+        },
+        {
+          "target": 2307168,
+          "site": 612594,
+          "instruction": "lea edx, [ecx*2 + 0x233460]"
+        },
+        {
+          "target": 2307066,
+          "site": 612645,
+          "instruction": "movzx ecx, word ptr [0x2333fa]"
+        },
+        {
+          "target": 2307168,
+          "site": 612662,
+          "instruction": "mov cx, word ptr [edx + ecx*2 + 0x233460]"
+        },
+        {
+          "target": 2307066,
+          "site": 612799,
+          "instruction": "movzx edx, word ptr [0x2333fa]"
+        },
+        {
+          "target": 2307168,
+          "site": 612817,
+          "instruction": "mov dx, word ptr [eax + edx*2 + 0x233460]"
+        },
+        {
+          "target": 2307068,
+          "site": 612905,
+          "instruction": "movzx edx, word ptr [0x2333fc]"
+        },
+        {
+          "target": 2307168,
+          "site": 612912,
+          "instruction": "lea eax, [edx*2 + 0x233460]"
+        },
+        {
+          "target": 2307070,
+          "site": 612964,
+          "instruction": "movzx edx, word ptr [0x2333fe]"
+        },
+        {
+          "target": 2307168,
+          "site": 612982,
+          "instruction": "mov dx, word ptr [eax + edx*2 + 0x233460]"
+        },
+        {
+          "target": 2307070,
+          "site": 613121,
+          "instruction": "movzx eax, word ptr [0x2333fe]"
+        },
+        {
+          "target": 2307168,
+          "site": 613139,
+          "instruction": "mov ax, word ptr [ecx + eax*2 + 0x233460]"
+        }
+      ]
+    },
+    {
+      "address": 2307300,
+      "end": 2307432,
+      "source": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤ　ユ　ヨラリルレロワ　ヲ　ンァィゥェォャュョッ　゛゜ー　　{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2307564,
+      "end": 2307696,
+      "source": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわ　を　ん　　　　　　　　　　　　　　　{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2307696,
+      "end": 2307798,
+      "source": "かきくけこさしすせそたちつてとはひふへほカキクケコサシスセソタチツテトハヒフヘホぱぴぷぺぽパピプペポ{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2307798,
+      "end": 2307900,
+      "source": "がぎぐげござじずぜぞだぢづでどばびぶべぼガギグゲゴザジズゼゾダヂヅデドバビブベボばびぶべぼバビブベボ{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2307900,
+      "end": 2307942,
+      "source": "はひふへほハヒフヘホばびぶべぼバビブベボ{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2307942,
+      "end": 2307984,
+      "source": "ぱぴぷぺぽパピプペポぱぴぷぺぽパピプペポ{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2307984,
+      "end": 2308028,
+      "source": "亜唖阿哀愛挨葵悪握芦梓圧斡扱飴綾安庵暗案闇{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308028,
+      "end": 2308098,
+      "source": "以伊位依偉囲委威意易為異移維胃衣違遺医井育一壱逸稲印員因引飲院陰隠韻{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308098,
+      "end": 2308122,
+      "source": "右宇羽渦嘘鬱浦噂云運雲{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308122,
+      "end": 2308172,
+      "source": "営影映栄永英衛鋭液益悦越閲円園宴延援演炎煙燕縁遠{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308172,
+      "end": 2308218,
+      "source": "汚凹央奥往応押横欧殴王翁黄岡沖憶乙俺恩温穏音{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308218,
+      "end": 2308480,
+      "source": "下化仮何価佳可嘉夏家寡暇果歌河火稼花苛荷華課嘩過我牙画芽賀雅餓介会解回壊廻快怪悔懐戒改海界皆絵開階貝凱外害慨涯街鎧骸垣各拡格核獲確穫覚角革学岳楽額顎掛笠樫梶割活滑褐叶株兜鎌噛刈冠寒刊勘巻完寛干感慣憾換敢歓汗漢甘監看管簡肝艦観貫還閂間閑関陷韓館丸含眼岩雁頑顔癌願{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308480,
+      "end": 2308712,
+      "source": "企危喜器基奇嬉寄岐希揮旗既期機帰毅気祈季稀紀規記貴起軌輝飢騎鬼亀偽儀宜技欺犠疑義議菊吉喫橘詰杵客脚逆久仇休吸宮弓急救求泣球究窮級給旧牛去居巨拒拠挙許漁魚亨京供凶協匡叫境強恐挟教橋況狂狭胸脅興郷鏡響驚仰暁業局曲極玉均巾錦禁筋緊近金銀{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308712,
+      "end": 2308756,
+      "source": "九句区狗苦駆駒具愚空串屈掘靴熊繰桑君薫訓軍{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308756,
+      "end": 2308900,
+      "source": "袈係傾刑兄型契形恵慶憩掲携敬景稽系経継繋計警軽頚芸迎睨劇撃激隙傑欠決潔穴結血月件健睫兼券剣喧堅嫌憲懸拳検権犬献研肩見謙賢遣険験元原厳幻減現言限{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2308900,
+      "end": 2309084,
+      "source": "個古呼固弧己故股虎誇跨雇鼓五互午吾後御悟語護交候光公功効厚口向喉好孝宏工巧幸広≫康弘恒慌抗控攻晃更校構江洪溝甲皇硬紅絞鋼考荒行貢降項香高剛号合拷豪轟克刻国酷黒獄腰骨頃今困婚恨根混渭魂{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2309084,
+      "end": 2309208,
+      "source": "佐叉左差査沙鎖裟座債催再最哉塞妻彩才採歳済砕祭斎細裁載際剤在材罪財冴坂阪咲崎作削昨策錯桜察拶撮札殺雑三参山惨撤散産算酸斬残{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2309208,
+      "end": 2309682,
+      "source": "仕使刺司史嗣四士始姉姿子市師志思指支旨止死氏獅私紙舐紫肢至視詩誠誌資賜飼事似侍児字寺慈持峙時次治爾磁示耳自辞鹿式識七叱執失室漆疾質実舎写射捨赦煮社者謝車蛇邪借釈若寂弱主取守手朱殊狩種趣酒首受呪授樹収周宗就州修拾秀秋終習衆襲讐蹴週住充十柔獣縦重銃宿祝縮塾熟出術述俊春瞬旬淳準潤純巡順処初所緒書諸助女序徐除傷償勝哨商唱将小少尚床彰承招掌昇昌昭晶松消渉焼焦照省称章笑紹衝証詳象賞鐘障∩踵上丈乗冗剰城場壌常情条状譲飾織職色触食辱尻伸信侵寝心慎振新晋森浸深申真神親身辛進震人仁刃尽陣{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2309682,
+      "end": 2309718,
+      "source": "須図吹垂推水粋衰遂彗随髄崇数杉澄寸{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2309718,
+      "end": 2309866,
+      "source": "世瀬是凄制征性成政整星晴正清牲生盛精聖声製西誠誓請醒青静斉脆席惜昔石積籍績責赤切接折設節説雪絶仙先千占宣専川戦泉浅洗染煽旋線船薦詮践選閃鮮前善然全{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2309866,
+      "end": 2309982,
+      "source": "狙礎祖粗素組蘇∧訴阻僧創双倉壮爽想掻操早曹巣漕争相総聡草葬蒼装走送騒像増憎臓蔵造促側則即息束足速属賊族続卒存尊損村{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2309982,
+      "end": 2310094,
+      "source": "他多太汰唾妥打駄体対耐待態戴替泰滞腿袋貸退隊代台大第題滝択沢卵諾叩達辰奪脱谷狸誰単嘆担淡短端耽誕鍛団弾断段男談{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310094,
+      "end": 2310168,
+      "source": "値知地恥智池置致遅馳築竹蓄秩茶着中仲宙忠昼注虫駐猪丁蝶調諜超長頂鳥直沈珍{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310168,
+      "end": 2310196,
+      "source": "津椎追鎚痛通塚掴潰坪爪釣鶴{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310196,
+      "end": 2310266,
+      "source": "低停偵剃定帝底庭弟抵提梯逞程締諦敵的笛適哲徹撤鉄天展店添転点伝殿田電{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310266,
+      "end": 2310390,
+      "source": "塗徒斗杜渡登賭途都努度土奴倒党冬刀唐島嶋投東桃棟盗当等答筒統到藤討豆踏逃透頭闘働動同堂導憧童胴道銅得徳特督篤毒独読凸突届鈍{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310390,
+      "end": 2310408,
+      "source": "奈内薙謎馴南軟難{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310408,
+      "end": 2310432,
+      "source": "二弐贄肉虹日入如任忍認{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310436,
+      "end": 2310452,
+      "source": "涅猫熱年念捻燃{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310452,
+      "end": 2310466,
+      "source": "乃之悩納能脳{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310466,
+      "end": 2310582,
+      "source": "把覇波派破婆罵馬廃拝排敗杯背輩配倍培梅買売這剥博拍泊白薄迫漠爆筈肌畑八発髪罰抜隼伴判半反帆板汎版繁般範飯晩番盤般榮{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310582,
+      "end": 2310674,
+      "source": "卑否彼悲扉批斐比疲皮秘避非飛樋備尾微美鼻匹彦膝肘必筆桧姫百標氷票表評豹描病秒鋲品浜瀬貧頻敏{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310674,
+      "end": 2310752,
+      "source": "不付夫冨布府怖普浮父符腐腑負侮武舞部封風伏副復服福複覆淵∇払沸仏物分奮雰文聞{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310752,
+      "end": 2310792,
+      "source": "兵平柄並閉聘米壁別瞥蔑変片編辺返勉弁鞭{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310792,
+      "end": 2310898,
+      "source": "保捕歩補輔穂墓暮包呆報宝峰峯崩抱放方朋法泡砲芳褒訪豊邦鋒鳳坊妨忘忙暴望某棒冒謀貌防吠頬北僕墨撲牧掘本翻凡{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310898,
+      "end": 2310926,
+      "source": "磨魔埋妹枚毎幕抹末万慢満卍{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310926,
+      "end": 2310946,
+      "source": "味未魅巳密稔脈妙民{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310946,
+      "end": 2310956,
+      "source": "務夢無霧{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310956,
+      "end": 2310976,
+      "source": "名命明盟迷銘鳴滅面{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2310976,
+      "end": 2311006,
+      "source": "模茂毛猛網儲木黙目餅戻貰問門{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311006,
+      "end": 2311034,
+      "source": "也夜野弥矢厄役約薬訳躍靖藪{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311038,
+      "end": 2311076,
+      "source": "愉油癒唯優勇友憂有湧由祐裕誘遊雄融夕{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311080,
+      "end": 2311128,
+      "source": "予余与誉預妖容揚揺曜様洋用葉要踊遥陽養抑欲浴翌{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311128,
+      "end": 2311154,
+      "source": "羅裸来頼雷絡落埒乱嵐欄覧{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311154,
+      "end": 2311226,
+      "source": "利理裏里離陸率立懍略流溜留隆竜龍慮旅了両凌料涼療糧良量領力緑林凛臨輪隣{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311226,
+      "end": 2311232,
+      "source": "涙類{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311232,
+      "end": 2311266,
+      "source": "令例冷励礼鈴零霊麗歴列烈裂練蓮錬{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311266,
+      "end": 2311294,
+      "source": "路露労廊弄朗浪狼老郎六録論{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311294,
+      "end": 2311312,
+      "source": "和話協惑枠鷲罠腕{END}",
+      "category": "intentional-keyboard",
+      "reason": "Native kana/kanji selection and embedded glyph order; Hangul tab already patched separately",
+      "typed_references": []
+    },
+    {
+      "address": 2311312,
+      "end": 2311376,
+      "source": "　。¨‐》′※⊥０Ｑｑけのゃゥソト　　　名前を入力してください{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": [
+        {
+          "target": 2311312,
+          "site": 606849,
+          "instruction": "mov dword ptr [0x2f8768], 0x234490"
+        },
+        {
+          "target": 2311352,
+          "site": 606859,
+          "instruction": "mov dword ptr [0x2f8764], 0x2344b8"
+        },
+        {
+          "target": 2311344,
+          "site": 607011,
+          "instruction": "movzx edx, word ptr [0x2344b0]"
+        },
+        {
+          "target": 2311352,
+          "site": 607018,
+          "instruction": "lea eax, [edx*2 + 0x2344b8]"
+        }
+      ]
+    },
+    {
+      "address": 2311376,
+      "end": 2311400,
+      "source": "名字を入力してください{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311400,
+      "end": 2311430,
+      "source": "ヒーロー名を入力してください{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311430,
+      "end": 2311476,
+      "source": "名字を入力してください\nひらがなを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311476,
+      "end": 2311522,
+      "source": "名前を入力してください\nひらがなを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311522,
+      "end": 2311574,
+      "source": "ヒーロー名を入力してください\nひらがなを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311574,
+      "end": 2311620,
+      "source": "名字を入力してください\nカタカナを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311620,
+      "end": 2311666,
+      "source": "名前を入力してください\nカタカナを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311666,
+      "end": 2311718,
+      "source": "ヒーロー名を入力してください\nカタカナを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311718,
+      "end": 2311770,
+      "source": "名字を入力してください\nアルファベットを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311770,
+      "end": 2311822,
+      "source": "名前を入力してください\nアルファベットを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311822,
+      "end": 2311880,
+      "source": "ヒーロー名を入力してください\nアルファベットを入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311880,
+      "end": 2311922,
+      "source": "名字を入力してください\n漢字を入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311922,
+      "end": 2311964,
+      "source": "名前を入力してください\n漢字を入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2311964,
+      "end": 2312012,
+      "source": "ヒーロー名を入力してください\n漢字を入力します{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2312012,
+      "end": 2312034,
+      "source": "これでよろしいですか{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2312034,
+      "end": 2312052,
+      "source": "削除戻る進む決定{END}",
+      "category": "translated-name-ui",
+      "reason": "Name-entry prompts already translated by the separate name UI builder",
+      "typed_references": []
+    },
+    {
+      "address": 2316564,
+      "end": 2316688,
+      "source": "　’＄∪８いずはれゼブミョ　すでに{9208}が\nダウンロードされています\nほかのビジュアルメモリに{8003}{8002}ダウンロードを行ないますか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2316688,
+      "end": 2316770,
+      "source": "ビジュアルメモリの空き容量が\n足りません…他のビジュアルメモリを\n使用しますか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2316770,
+      "end": 2316840,
+      "source": "ダウンロードに失敗しました\nほかのビジュアルメモリを\n使用しますか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2316840,
+      "end": 2316922,
+      "source": "ミニゲーム用に６１ブロックの\n空き容量が必要です\nダウンロードをおこないますか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2316922,
+      "end": 2317036,
+      "source": "すでにミニゲーム（ＶＭ実行ファイル）が\n入っています、消去すると遊べなく\nなります、上書きしてもかまいませんか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317036,
+      "end": 2317080,
+      "source": "ダウンロード中…\n電源を切らないでください{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317080,
+      "end": 2317122,
+      "source": "ほかのビジュアルメモリを\n使用しますか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317122,
+      "end": 2317180,
+      "source": "ダウンロード中…\nビジュアルメモリを抜かないで\nください{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317180,
+      "end": 2317250,
+      "source": "ダウンロードに失敗しました\nほかのビジュアルメモリを\n使用しますか？{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317250,
+      "end": 2317302,
+      "source": "ダウンロードが完了しました\n{9208}を\nお楽しみください{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317302,
+      "end": 2317320,
+      "source": "あつめてガチャラ{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2317320,
+      "end": 2317336,
+      "source": "ＦさんＧｏＧｏ{END}",
+      "category": "preserved-dreamcast-vmu",
+      "reason": "Dreamcast VMU feature data, part of the retained legacy review",
+      "typed_references": []
+    },
+    {
+      "address": 2317336,
+      "end": 2317352,
+      "source": "あうととりがー{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2351310,
+      "end": 2351562,
+      "source": "〆惜　戚　斥　昔　析　石　積　籍　績　脊　責　赤　跡　蹟　碩　切　拙　接　摂　折　設　窃　節　説　雪　絶　舌　蝉　羨　腺　舛　船　薦　詮　賎　岨　措　曾　曽　楚　狙　疏　疎　礎　祖　租　粗　素　づ　と　づ　ぼ　づ　む　づ　居　ど　づ　居　に　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": [
+        {
+          "target": 2351312,
+          "site": 765937,
+          "instruction": "push 0x23e0d0"
+        }
+      ]
+    },
+    {
+      "address": 2351562,
+      "end": 2351578,
+      "source": "てね　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351578,
+      "end": 2351594,
+      "source": "てぬ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351594,
+      "end": 2351610,
+      "source": "てギ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351610,
+      "end": 2351630,
+      "source": "て恐　の　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351630,
+      "end": 2351650,
+      "source": "て恐　は　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351650,
+      "end": 2351670,
+      "source": "て恐　ば　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351670,
+      "end": 2351694,
+      "source": "て巨　恐　ヂ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351694,
+      "end": 2351718,
+      "source": "て巨　恐　ぱ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351718,
+      "end": 2351742,
+      "source": "て巨　恐　ぴ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351742,
+      "end": 2351766,
+      "source": "て巨　恐　ぽ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351766,
+      "end": 2351790,
+      "source": "て巨　恐　ぽ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351790,
+      "end": 2351814,
+      "source": "て巨　恐　び　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351814,
+      "end": 2351838,
+      "source": "て巨　恐　ふ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351838,
+      "end": 2351862,
+      "source": "て巨　恐　ひ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351862,
+      "end": 2351886,
+      "source": "て巨　恐　ぶ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351886,
+      "end": 2351910,
+      "source": "て巨　恐　ぷ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351910,
+      "end": 2351934,
+      "source": "て巨　恐　へ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2351934,
+      "end": 2351958,
+      "source": "て巨　恐　べ　づ　居　{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "u32 ID/flag records, including sequential values 0x800..0x85A; high/low halves misread as glyphs",
+      "typed_references": []
+    },
+    {
+      "address": 2362240,
+      "end": 2362344,
+      "source": "　｜′⇔Ｆｖ　　コージャのアブラーゲ・ミソスープ宅に住む\nニボシ・ミソスープくんから\n買い物の仕事です{END}",
+      "category": "previously-reviewed-translated-duplicate",
+      "reason": "Unreferenced old guide copy; active indexed copy is translated and byte-verified in current overlay",
+      "typed_references": []
+    },
+    {
+      "address": 2362344,
+      "end": 2362426,
+      "source": "コージャのチャシル邸にお住いの\nジャスミン・チャシル様から\nお買い物のご依頼です{END}",
+      "category": "previously-reviewed-translated-duplicate",
+      "reason": "Unreferenced old guide copy; active indexed copy is translated and byte-verified in current overlay",
+      "typed_references": []
+    },
+    {
+      "address": 2362426,
+      "end": 2362516,
+      "source": "コージャのココノッツマンション２階に住む\n小説家ノート・ブックさんから\n買い物の仕事です{END}",
+      "category": "previously-reviewed-translated-duplicate",
+      "reason": "Unreferenced old guide copy; active indexed copy is translated and byte-verified in current overlay",
+      "typed_references": []
+    },
+    {
+      "address": 2362516,
+      "end": 2362600,
+      "source": "コージャのスコット・ハンセン宅に住む\nスコット・ハンセンさんから\n買い物の仕事です{END}",
+      "category": "previously-reviewed-translated-duplicate",
+      "reason": "Unreferenced old guide copy; active indexed copy is translated and byte-verified in current overlay",
+      "typed_references": []
+    },
+    {
+      "address": 2362600,
+      "end": 2362684,
+      "source": "コージャのバロン・オブライト宅に住む\nバロン・オブライトさんから\n買い物の仕事です{END}",
+      "category": "previously-reviewed-translated-duplicate",
+      "reason": "Unreferenced old guide copy; active indexed copy is translated and byte-verified in current overlay",
+      "typed_references": []
+    },
+    {
+      "address": 2362684,
+      "end": 2362766,
+      "source": "コージャのチャシル邸にお住いの\nジャスミン・チャシル様から\nお買い物のご依頼です{END}",
+      "category": "previously-reviewed-translated-duplicate",
+      "reason": "Unreferenced old guide copy; active indexed copy is translated and byte-verified in current overlay",
+      "typed_references": []
+    },
+    {
+      "address": 2363118,
+      "end": 2363324,
+      "source": "　コージャのアブラーゲ・ミソスープ宅に住む\nニボシ・ミソスープくんの\n具合が悪いようです！　ただちに{8003}{8002}コージャのアブラーゲ・ミソスープ宅へ\n向かって大至急、ニボシくんを\nオートリー病院へ運んでください！{END}",
+      "category": "previously-reviewed-unreferenced-japanese",
+      "reason": "Genuine Japanese text or table+text; no Xbox .text reference discovered. Preserve pending any dynamic evidence",
+      "typed_references": []
+    },
+    {
+      "address": 2543502,
+      "end": 2543558,
+      "source": "―3　　沃0　0　　潟　蛾　規　柿　潟　岳　規　姦　卸{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Float coordinate array; scanner terminators are half-words within float values",
+      "typed_references": [
+        {
+          "target": 2543504,
+          "site": 1101320,
+          "instruction": "mov edx, dword ptr [0x26cf90]"
+        },
+        {
+          "target": 2543504,
+          "site": 1103267,
+          "instruction": "mov edx, dword ptr [0x26cf90]"
+        },
+        {
+          "target": 2543512,
+          "site": 1114183,
+          "instruction": "mov dword ptr [0x26cf98], edi"
+        },
+        {
+          "target": 2543512,
+          "site": 1114449,
+          "instruction": "mov eax, dword ptr [0x26cf98]"
+        },
+        {
+          "target": 2543512,
+          "site": 1114490,
+          "instruction": "mov dword ptr [0x26cf98], 0"
+        },
+        {
+          "target": 2543512,
+          "site": 1126633,
+          "instruction": "mov dword ptr [0x26cf98], ebp"
+        },
+        {
+          "target": 2543512,
+          "site": 1127625,
+          "instruction": "mov dword ptr [0x26cf98], 1"
+        },
+        {
+          "target": 2543512,
+          "site": 1128777,
+          "instruction": "mov dword ptr [0x26cf98], ebp"
+        }
+      ]
+    },
+    {
+      "address": 2543558,
+      "end": 2543574,
+      "source": "諌　希　願　樺{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Float coordinate array; scanner terminators are half-words within float values",
+      "typed_references": []
+    },
+    {
+      "address": 2543574,
+      "end": 2543666,
+      "source": "緩　丘　基　燕　飴　求　甥　竃　易　戯　鴬　眼　鯵　球　価　瑛　鯵　轄　化　丸　架　球　願{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Float coordinate array; scanner terminators are half-words within float values",
+      "typed_references": []
+    },
+    {
+      "address": 2543666,
+      "end": 2543690,
+      "source": "忌　会{C000}久　患　癌　敢{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Float coordinate array; scanner terminators are half-words within float values",
+      "typed_references": []
+    },
+    {
+      "address": 2543690,
+      "end": 2543734,
+      "source": "汲　伎　燕　過　貫　願　兜　鴬　柑　苛　兜{END}",
+      "category": "previously-reviewed-binary",
+      "reason": "Float coordinate array; scanner terminators are half-words within float values",
+      "typed_references": []
+    }
+  ]
+}

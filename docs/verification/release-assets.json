@@ -1,15 +1,15 @@
 {
-  "version": "v0.87",
+  "version": "v0.88",
   "assets": [
     {
-      "file": "Rent-A-Hero-No1-Kr-Patcher-v0.87.exe",
-      "size": 121418499,
-      "sha256": "1a7557d83d29bd713dce66a1be8cc86250103656f965ce3e7ad33b898401d01a"
+      "file": "Rent-A-Hero-No1-Kr-Patcher-v0.88.exe",
+      "size": 121417486,
+      "sha256": "253a279adf0d0bd1f8ff8ae4d2938fe469b9b8e3c593fdcd6deb75dece55acc0"
     },
     {
-      "file": "Rent-A-Hero-No1-Kr-patch-data-v0.87.zip",
-      "size": 109681512,
-      "sha256": "2a0c8546d734117102ce5e3e13bb6d6b1104cba39b99954e6c99089962cdc91f"
+      "file": "Rent-A-Hero-No1-Kr-patch-data-v0.88.zip",
+      "size": 109681796,
+      "sha256": "66f5827a4101fd2d21d3259059528e476f57e267945cc2ecfb2baff5a5480870"
     },
     {
       "file": "hakuX-Integrated-QA2-RentHero-20261202.apk",

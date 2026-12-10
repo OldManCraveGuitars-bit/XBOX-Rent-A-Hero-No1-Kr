@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "version": "v0.88",
+  "iso_sha256": "806bc4b9a2d468b0a6652c103b2ed25479a9620a79da47b37ffbf14e59fa641f",
+  "iso_size": 2482765824,
+  "xbe_sha256": "5b4ca18ade562a0562dbebc3a781e3d38d031d53a51eee8952ae56233cf3e271",
+  "new_unique_strings": 7,
+  "bomb_rows": 5,
+  "diagnostic_rows": 2,
+  "registered_entries_byte_verified": 2244,
+  "indexed_pool_candidates_checked": 77,
+  "raw_candidates_reviewed": 415,
+  "native_control_families_checked": 17,
+  "green_and_restore_codes_preserved": true,
+  "diagnostic_button_wait_preserved": true,
+  "changed_files": [
+    "DEFAULT.XBE"
+  ],
+  "unchanged_files": 1450,
+  "changed_xbe_bytes": 282,
+  "all_game_code_fonts_existing_text_images_models_audio_movies_and_scenarios_preserved": true,
+  "manager_exe_checks": 122,
+  "pc_bomb_instruction_checked": true,
+  "pc_loaded_new_strings_checked": 7,
+  "original_hdd_and_eeprom_preserved": true,
+  "qa_temporary_copies_removed": true,
+  "full_bomb_success_playthrough": false,
+  "full_game_playthrough": false,
+  "android_scene_retest": false,
+  "xbox_hardware_retest": false,
+  "apk_changed": false,
+  "pc_qa_method": "Normal boot and ordinary save load on independent HDD/EEPROM copies; original bomb callback queued through two temporary native request fields; no game save written; normal emulator shutdown and temporary copies removed"
+}

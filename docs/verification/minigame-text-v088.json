@@ -1,0 +1,248 @@
+{
+  "passed": true,
+  "xbe_sha256": "5b4ca18ade562a0562dbebc3a781e3d38d031d53a51eee8952ae56233cf3e271",
+  "translation_sha256": "955f29462cd9d228609062d615f6c9b0d3dbc2946c5aadf583ea702ff773d106",
+  "strings": 7,
+  "bomb_rows": 5,
+  "diagnostic_rows": 2,
+  "native_initializers_and_selectors_executed": true,
+  "all_green_glyphs_and_final_color_restore_preserved": true,
+  "diagnostic_wait_and_end_preserved": true,
+  "true_table_counts_and_alignment_preserved": true,
+  "invalid_edit_rejections": 4,
+  "cases": [
+    {
+      "id": "XBE/bomb-disarm:000",
+      "translation": "{8201}첫 번째 잠금을 해제했다{8200}{END}",
+      "selected_address": "0x235f10",
+      "layout": [
+        {
+          "complete": true,
+          "native_slots": 13,
+          "waiting_for_button": false,
+          "rows": 1,
+          "max_right": 292,
+          "max_bottom": 40,
+          "outside": []
+        }
+      ],
+      "green_and_restore_codes_preserved": true,
+      "wait_preserved": false
+    },
+    {
+      "id": "XBE/bomb-disarm:001",
+      "translation": "{8201}두 번째 잠금을 해제했다{8200}{END}",
+      "selected_address": "0x235f30",
+      "layout": [
+        {
+          "complete": true,
+          "native_slots": 13,
+          "waiting_for_button": false,
+          "rows": 1,
+          "max_right": 292,
+          "max_bottom": 40,
+          "outside": []
+        }
+      ],
+      "green_and_restore_codes_preserved": true,
+      "wait_preserved": false
+    },
+    {
+      "id": "XBE/bomb-disarm:002",
+      "translation": "{8201}세 번째 잠금을 해제했다{8200}{END}",
+      "selected_address": "0x235f50",
+      "layout": [
+        {
+          "complete": true,
+          "native_slots": 13,
+          "waiting_for_button": false,
+          "rows": 1,
+          "max_right": 292,
+          "max_bottom": 40,
+          "outside": []
+        }
+      ],
+      "green_and_restore_codes_preserved": true,
+      "wait_preserved": false
+    },
+    {
+      "id": "XBE/bomb-disarm:003",
+      "translation": "{8201}마지막 잠금을 해제했다{8200}{END}",
+      "selected_address": "0x235f70",
+      "layout": [
+        {
+          "complete": true,
+          "native_slots": 12,
+          "waiting_for_button": false,
+          "rows": 1,
+          "max_right": 280,
+          "max_bottom": 40,
+          "outside": []
+        }
+      ],
+      "green_and_restore_codes_preserved": true,
+      "wait_preserved": false
+    },
+    {
+      "id": "XBE/bomb-disarm:004",
+      "translation": "{8201}기회는 한 번…\n같은 색 버튼을 신중히 누르자{8200}{END}",
+      "selected_address": "0x235f8e",
+      "layout": [
+        {
+          "complete": true,
+          "native_slots": 37,
+          "waiting_for_button": false,
+          "rows": 2,
+          "max_right": 352,
+          "max_bottom": 64,
+          "outside": []
+        }
+      ],
+      "green_and_restore_codes_preserved": true,
+      "wait_preserved": false
+    },
+    {
+      "id": "XBE/system-diagnostic:000",
+      "translation": "메시지 창을 연속으로 두 번 열었습니다.{8003}{END}",
+      "selected_address": "0x224c20",
+      "layout": [
+        {
+          "complete": false,
+          "native_slots": 22,
+          "waiting_for_button": true,
+          "rows": 1,
+          "max_right": 472,
+          "max_bottom": 40,
+          "outside": [],
+          "glyph_ids": [
+            7764,
+            9948,
+            11712,
+            3495,
+            12349,
+            11076,
+            3495,
+            10736,
+            9613,
+            11068,
+            7260,
+            3495,
+            6224,
+            3495,
+            8328,
+            3495,
+            10740,
+            10696,
+            9909,
+            5832,
+            5860,
+            3509
+          ]
+        },
+        {
+          "complete": true,
+          "native_slots": 22,
+          "waiting_for_button": false,
+          "rows": 0,
+          "max_right": 16,
+          "max_bottom": 16,
+          "outside": [],
+          "glyph_ids": [
+            7764,
+            9948,
+            11712,
+            3495,
+            12349,
+            11076,
+            3495,
+            10736,
+            9613,
+            11068,
+            7260,
+            3495,
+            6224,
+            3495,
+            8328,
+            3495,
+            10740,
+            10696,
+            9909,
+            5832,
+            5860,
+            3509
+          ]
+        }
+      ],
+      "green_and_restore_codes_preserved": false,
+      "wait_preserved": true
+    },
+    {
+      "id": "XBE/system-diagnostic:001",
+      "translation": "효과음 핸들을 얻지 못했습니다.{8003}{END}",
+      "selected_address": "0x224c50",
+      "layout": [
+        {
+          "complete": false,
+          "native_slots": 17,
+          "waiting_for_button": true,
+          "rows": 1,
+          "max_right": 376,
+          "max_bottom": 40,
+          "outside": [],
+          "glyph_ids": [
+            15016,
+            4348,
+            11084,
+            3495,
+            14712,
+            6372,
+            11076,
+            3495,
+            10683,
+            11712,
+            3495,
+            7867,
+            14728,
+            9909,
+            5832,
+            5860,
+            3509
+          ]
+        },
+        {
+          "complete": true,
+          "native_slots": 17,
+          "waiting_for_button": false,
+          "rows": 0,
+          "max_right": 16,
+          "max_bottom": 16,
+          "outside": [],
+          "glyph_ids": [
+            15016,
+            4348,
+            11084,
+            3495,
+            14712,
+            6372,
+            11076,
+            3495,
+            10683,
+            11712,
+            3495,
+            7867,
+            14728,
+            9909,
+            5832,
+            5860,
+            3509
+          ]
+        }
+      ],
+      "green_and_restore_codes_preserved": false,
+      "wait_preserved": true
+    }
+  ],
+  "live_game_memory_written": false,
+  "game_files_written": false,
+  "native_screen_verification_separate": true
+}
