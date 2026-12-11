@@ -1,5 +1,5 @@
 """Generate v1.1 documentation and checksums from verified release bytes."""
-import argparse,hashlib,json,shutil
+import argparse,hashlib,json,shutil,sys,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 REPO='https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr'
@@ -78,7 +78,19 @@ setjmp 헤더 변경은 수정된 puff.c에 표시되어 있습니다.
     assert records[1]['sha256']==test['patch_bundle_sha256']==delta['patch_bundle_sha256']
     assert records[2]['sha256']==apk['apk_sha256'] and records[3]['sha256']==apk['source_sha256']
     write(ROOT/'docs/verification/release-assets.json',json.dumps(dict(version=TAG,assets=records),indent=2)+'\n')
+    sys.path.insert(0,str(ROOT/'patcher'))
+    from engine import layout
+    with zipfile.ZipFile(ROOT/'patcher/patch-data.zip') as z:manifest=json.loads(z.read('manifest.json'))
+    compact_size=layout(manifest['source_files'],{})[2]
+    compact=next(r for r in test['runs'] if r['input_kind']=='compact-xiso')
+    original_name=Path(read(work/'analysis/disc_manifest.json')['source']).name
+    roms=[dict(role='패치 전 · 일본판 원본 전체 ISO',file=original_name,size=delta['source_size'],sha256=delta['source_sha256']),
+        dict(role='패치 전 · 검증용 일본판 compact XISO',file='original-compact.xiso.iso',size=compact_size,sha256=compact['source_sha256']),
+        dict(role='패치 후 · v1.1 한국어 XISO',file='Rent-A-Hero-No1-KO-v1.1.xiso.iso',size=delta['target_size'],sha256=delta['target_sha256'])]
+    rom_table='| 구분 | 크기(bytes) | SHA-256 |\n| --- | ---: | --- |\n'+'\n'.join(f"| {r['role']} | {r['size']:,} | `{r['sha256']}` |" for r in roms)
+    write(ROOT/'docs/verification/rom-hashes-v11.json',json.dumps(dict(version=TAG,roms=roms,original_images_not_distributed=True),ensure_ascii=False,indent=2)+'\n')
     sums=''.join(f"{r['sha256']}  {r['file']}\n" for r in records)
+    sums+='\n# ROM hashes before/after patching; ROM images are NOT included.\n'+''.join(f"{r['sha256']}  {r['file']}\n" for r in roms)
     write(ROOT/'SHA256SUMS.txt',sums);write(ROOT/'dist/SHA256SUMS.txt',sums)
     rows='\n'.join(f"| [{r['file']}]({REPO}/releases/download/{TAG}/{r['file']}) | {r['size']:,} | `{r['sha256']}` |" for r in records)
     hashes=f'''# 비공식 한글패치 v1.1 SHA-256
@@ -87,14 +99,15 @@ setjmp 헤더 변경은 수정된 puff.c에 표시되어 있습니다.
 | --- | ---: | --- |
 {rows}
 
-| 게임 이미지 — 원본은 직접 준비 | 크기(bytes) | SHA-256 |
-| --- | ---: | --- |
-| 일본판 원본 전체 ISO | {delta['source_size']:,} | `{delta['source_sha256']}` |
-| v1.1 패치 결과 XISO | {delta['target_size']:,} | `{delta['target_sha256']}` |
+## 롬 패치 전·후 SHA-256
+
+{rom_table}
 
 compact 원본은 내부 파일 1,451개의 경로·크기·SHA-256으로 확인합니다.
 이미 한글화된 이미지에는 적용하지 않습니다. 컨테이너 모양이 달라도 지원하는
-일본판 원본이면 패치 결과 전체 해시는 위 값과 같습니다.
+일본판 원본이면 패치 결과 전체 해시는 위 값과 같습니다. 표의 compact 해시는
+검증에 사용한 배치의 값이며, 같은 원본 파일을 다른 배치로 묶으면 전체 해시는
+달라질 수 있습니다. 파일명을 바꿔도 파일의 SHA-256 값은 바뀌지 않습니다.
 
 검증에 사용한 r8의 전체 ISO 해시는 `{image['end_tested_r8_iso_sha256']}`입니다.
 v1.1은 그 이미지의 게임 파일 1,452개를 그대로 보존하고, 파일 사이 미사용
@@ -250,6 +263,12 @@ powershell -ExecutionPolicy Bypass -File tools/build_patcher.ps1
 {overview}
 {downloads}
 {install}
+## 롬 패치 전·후 SHA-256
+
+{rom_table}
+
+compact 원본의 전체 해시는 디스크 배치에 따라 달라질 수 있습니다. 표의 값은 EXE 검증에 사용한 이미지 기준입니다. 원본 게임 이미지는 배포하지 않습니다.
+
 ## 조작
 
 {controls}
@@ -290,6 +309,12 @@ powershell -ExecutionPolicy Bypass -File tools/build_patcher.ps1
 | 배포 파일 | 크기(bytes) | SHA-256 |
 | --- | ---: | --- |
 {rows}
+
+### 롬 패치 전·후 SHA-256
+
+{rom_table}
+
+compact 원본의 전체 해시는 디스크 배치에 따라 달라질 수 있습니다. 표의 값은 EXE 검증에 사용한 이미지 기준입니다. 원본 게임 이미지는 배포하지 않습니다.
 
 패치 결과 XISO: **{delta['target_size']:,} bytes**
 

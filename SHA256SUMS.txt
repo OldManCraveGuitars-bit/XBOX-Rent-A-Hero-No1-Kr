@@ -2,3 +2,8 @@ fad0c4a44e5c1ec53f6e4c935f28093f672ecae4eea634d4f5059546b26acda6  Rent-A-Hero-No
 1fff90e1cd97ea9d0868b17e3439edd016f8098a19bff391ef5b0c5aaef13264  Rent-A-Hero-No1-Kr-patch-data-v1.1.zip
 b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09  hakuX-Integrated-QA2-RentHero-20261202.apk
 c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5  hakuX-Integrated-QA2-RentHero-source-20261202.zip
+
+# ROM hashes before/after patching; ROM images are NOT included.
+4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047  Rent a Hero No. 1 (Japan).iso
+e739a3e23e4c91323541bbdc302f1f76baa678525c00134c2fb5be0af1af6dc7  original-compact.xiso.iso
+f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8  Rent-A-Hero-No1-KO-v1.1.xiso.iso

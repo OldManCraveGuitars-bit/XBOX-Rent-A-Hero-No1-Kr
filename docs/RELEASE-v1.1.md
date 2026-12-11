@@ -117,6 +117,16 @@ Xbox 본체에서는 개조 게임을 실행할 수 있는 환경이 필요합�
 | [hakuX-Integrated-QA2-RentHero-20261202.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-RentHero-20261202.apk) | 7,043,451 | `b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09` |
 | [hakuX-Integrated-QA2-RentHero-source-20261202.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-RentHero-source-20261202.zip) | 44,158,013 | `c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5` |
 
+### 롬 패치 전·후 SHA-256
+
+| 구분 | 크기(bytes) | SHA-256 |
+| --- | ---: | --- |
+| 패치 전 · 일본판 원본 전체 ISO | 7,825,162,240 | `4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047` |
+| 패치 전 · 검증용 일본판 compact XISO | 2,480,340,992 | `e739a3e23e4c91323541bbdc302f1f76baa678525c00134c2fb5be0af1af6dc7` |
+| 패치 후 · v1.1 한국어 XISO | 2,483,879,936 | `f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8` |
+
+compact 원본의 전체 해시는 디스크 배치에 따라 달라질 수 있습니다. 표의 값은 EXE 검증에 사용한 이미지 기준입니다. 원본 게임 이미지는 배포하지 않습니다.
+
 패치 결과 XISO: **2,483,879,936 bytes**
 
 `f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8`

@@ -1,0 +1,24 @@
+{
+  "version": "v1.1",
+  "roms": [
+    {
+      "role": "패치 전 · 일본판 원본 전체 ISO",
+      "file": "Rent a Hero No. 1 (Japan).iso",
+      "size": 7825162240,
+      "sha256": "4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047"
+    },
+    {
+      "role": "패치 전 · 검증용 일본판 compact XISO",
+      "file": "original-compact.xiso.iso",
+      "size": 2480340992,
+      "sha256": "e739a3e23e4c91323541bbdc302f1f76baa678525c00134c2fb5be0af1af6dc7"
+    },
+    {
+      "role": "패치 후 · v1.1 한국어 XISO",
+      "file": "Rent-A-Hero-No1-KO-v1.1.xiso.iso",
+      "size": 2483879936,
+      "sha256": "f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8"
+    }
+  ],
+  "original_images_not_distributed": true
+}
