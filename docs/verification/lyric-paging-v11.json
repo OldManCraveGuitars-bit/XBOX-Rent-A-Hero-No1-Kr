@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "candidate_sha256": "06178bb0738a6364310016c4d797d33ad88c250395f5daf588a3ed5f41242fb3",
+  "executed_sdk_calls": 866,
+  "private_textures_checked": 2,
+  "native_graphics_globals_restored": true,
+  "pause_uses_audio_clock": true,
+  "stop_hides_subtitles": true,
+  "clock_units_checked": [
+    5994,
+    44100,
+    90000,
+    10000000
+  ],
+  "movie_pause_and_stop_checked": true,
+  "native_sfd_start_scratch_argument_clobber_checked": true,
+  "frame_hook_registers_flags_stack_xmm_mxcsr_preserved": true,
+  "live_x87_stack_restored": true,
+  "native_gameplay_review_pending": true,
+  "bottom_center_quad": [
+    64.0,
+    384.0,
+    576.0,
+    448.0
+  ],
+  "all_tested_tracks_use_bottom_center": true,
+  "tracks_placement_checked": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "texture_not_rescaled": true,
+  "all_43_retail_frames_checked": true,
+  "readonly_synchronous_io_calls": 87,
+  "missing_and_truncated_files_safe": true
+}

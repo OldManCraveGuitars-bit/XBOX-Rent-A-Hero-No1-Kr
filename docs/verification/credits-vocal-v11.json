@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "iso_panel_sha256": "021c6aa70bafcb8b1fd51d854fd824a4a85f43254adeb282ddb53a6d11157717",
+  "actual_iso_panel_matches_verified_translation": true,
+  "main_vocal": {
+    "id": "ENDING/page:59/line:02",
+    "source": "唄:影山ヒロノブ(お手伝い光吉猛修)",
+    "translation": "노래: 카게야마 히로노부 (도움: 미츠요시 타케노부)",
+    "changed": true,
+    "original_bbox": [
+      89,
+      123,
+      397,
+      142
+    ],
+    "glyph_bbox": [
+      89,
+      122,
+      470,
+      142
+    ],
+    "font_size": 18,
+    "font_weight": "Regular",
+    "horizontal_scale": 1,
+    "region": [
+      89,
+      154,
+      470,
+      174
+    ]
+  },
+  "earlier_singer_role": [
+    {
+      "id": "ENDING/page:05/line:03",
+      "source": "カリスマンシンガー",
+      "translation": "카리스만 싱어",
+      "changed": true,
+      "original_bbox": [
+        381,
+        249,
+        507,
+        265
+      ],
+      "glyph_bbox": [
+        381,
+        251,
+        475,
+        265
+      ],
+      "font_size": 16,
+      "font_weight": "Regular",
+      "horizontal_scale": 1,
+      "region": [
+        381,
+        281,
+        507,
+        297
+      ]
+    },
+    {
+      "id": "ENDING/page:05/line:04",
+      "source": "光吉 猛修",
+      "translation": "미츠요시 타케노부",
+      "changed": true,
+      "original_bbox": [
+        402,
+        286,
+        488,
+        305
+      ],
+      "glyph_bbox": [
+        402,
+        288,
+        542,
+        305
+      ],
+      "font_size": 18,
+      "font_weight": "Regular",
+      "horizontal_scale": 1,
+      "region": [
+        402,
+        318,
+        542,
+        337
+      ]
+    }
+  ],
+  "primary_source": "https://www.marv.jp/titles/mc/912/",
+  "no_credit_changes_required": true
+}

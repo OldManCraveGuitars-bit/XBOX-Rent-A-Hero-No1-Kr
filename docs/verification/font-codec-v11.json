@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": 15409,
+  "all_11223_glyphs_pixel_exact": true,
+  "native_japanese_fallbacks": 4096,
+  "cache_eviction_and_style_cases": 82,
+  "malformed_deflate_bounds_checked": true,
+  "frontend_registers_and_flags_preserved": true,
+  "compiled_x86_executed": true,
+  "seconds": 221.99890279999818,
+  "debug": [
+    11309,
+    4,
+    433,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "xbe_sha256": "06178bb0738a6364310016c4d797d33ad88c250395f5daf588a3ed5f41242fb3"
+}

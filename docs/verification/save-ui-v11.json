@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "xbe_sha256": "d09aad1a82f4296cb94d28743da3485c48b3f17f597dcc36c30c9b7f29504ee2",
+  "repaired": [
+    "fixed save-slot time layout",
+    "armor distribution numeric atlas stale gutters"
+  ],
+  "save_slot_cases": 96,
+  "digit_draw_cases": 272,
+  "digit_filter_cases": 2560,
+  "checked_digits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "existing_dialogue_seam_cases": 90,
+  "other_bulk_upload_cases": 12,
+  "font_bitmaps_and_global_hangul_seam_guards_preserved": true,
+  "modern_r6_code_and_translations_preserved": true,
+  "save_io_and_data_format_preserved": true,
+  "original_save_files_unchanged": true,
+  "only_iso_executable_changed": true,
+  "archive_basis_sha256": "142e6cca54be483b97fceb57b8f44f45ccc39235289956b0cce91829670264fa",
+  "android_retest": false,
+  "full_game_playthrough": false,
+  "user_photos": [
+    "723A745E-6A03-4CA5-975C-DFD92199369B/1-사진-1.jpg",
+    "6B15847E-CE6C-46C8-BB83-607A96FAC137/1-사진-1.jpg"
+  ],
+  "evidence_sha256": {
+    "iso.json": "f9eb7102645f1ebda70010f9df2eeac88730af290b2934b777e9657b6854a618",
+    "native-runtime.json": "f8f2a036aba4329a866488dff0fbcc63676dbe787e99ea47029b26f50799d653",
+    "save-isolation.json": "255f1affcf8b45e63b583ae0bfc68288bb9642e23a4fe81aec7d49050f6e2e19",
+    "save-time-verification.json": "235cab392e99732c66e49b8eda570d8811c0e4db6c2dcab17c69e1f68bc8a463",
+    "armor-digit-verification.json": "0347fd3b4314665dec26b2623a5bb982e5218dd7c524d87350c311edd5a08378",
+    "regression.json": "83f9d160cdbadb48ed16fbe62d2eec35d38a5d314e1b193ef97e1fe415adfec7",
+    "scope.json": "428168f591fa7cf1d9b2600674c4345748a082aecd8bf70818b3fb9822f67901",
+    "frontend-verification.json": "3a4d39e7bf7fd1ba99360295d3e221ff090d2629ff15799416f9c6374e067556",
+    "source-integration.json": "fed2b597afe439e02a74d021debe9c10d4a5267cb5e147207a68512431362271",
+    "module.json": "a69dd9209e8cb74f08213ce768887164bd5bf10e5c478618f6c5469dfbad39ed"
+  },
+  "note": "Earlier native UI fixtures; all repaired code and glyphs preserved in v1.1 by scope comparison."
+}

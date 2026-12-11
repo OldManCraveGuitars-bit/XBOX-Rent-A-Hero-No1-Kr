@@ -1,0 +1,298 @@
+{
+  "passed": true,
+  "candidate_xbe_sha256": "06178bb0738a6364310016c4d797d33ad88c250395f5daf588a3ed5f41242fb3",
+  "caller_cases": 22,
+  "caption_uploads": 110,
+  "scoped_hook_cases": [
+    {
+      "caller": 148789,
+      "korean_handled": true
+    },
+    {
+      "caller": 148846,
+      "korean_handled": true
+    },
+    {
+      "caller": 148903,
+      "korean_handled": true
+    },
+    {
+      "caller": 148960,
+      "korean_handled": true
+    },
+    {
+      "caller": 149017,
+      "korean_handled": true
+    },
+    {
+      "caller": 149074,
+      "korean_handled": true
+    },
+    {
+      "caller": 149790,
+      "korean_handled": true
+    },
+    {
+      "caller": 149914,
+      "korean_handled": true
+    },
+    {
+      "caller": 149974,
+      "korean_handled": true
+    },
+    {
+      "caller": 150034,
+      "korean_handled": true
+    },
+    {
+      "caller": 150094,
+      "korean_handled": true
+    },
+    {
+      "caller": 150154,
+      "korean_handled": true
+    },
+    {
+      "caller": 151647,
+      "korean_handled": true
+    },
+    {
+      "caller": 151771,
+      "korean_handled": true
+    },
+    {
+      "caller": 151831,
+      "korean_handled": true
+    },
+    {
+      "caller": 151891,
+      "korean_handled": true
+    },
+    {
+      "caller": 151951,
+      "korean_handled": true
+    },
+    {
+      "caller": 152011,
+      "korean_handled": true
+    },
+    {
+      "caller": 152804,
+      "korean_handled": true
+    },
+    {
+      "caller": 152864,
+      "korean_handled": true
+    },
+    {
+      "caller": 152924,
+      "korean_handled": true
+    },
+    {
+      "caller": 152984,
+      "korean_handled": true
+    },
+    {
+      "caller": 153044,
+      "korean_handled": true
+    },
+    {
+      "caller": 153104,
+      "korean_handled": true
+    },
+    {
+      "caller": 153812,
+      "korean_handled": true
+    },
+    {
+      "caller": 153872,
+      "korean_handled": true
+    },
+    {
+      "caller": 153932,
+      "korean_handled": true
+    },
+    {
+      "caller": 154762,
+      "korean_handled": true
+    },
+    {
+      "caller": 154822,
+      "korean_handled": true
+    },
+    {
+      "caller": 154882,
+      "korean_handled": true
+    },
+    {
+      "caller": 466855,
+      "korean_handled": true
+    },
+    {
+      "caller": 466912,
+      "korean_handled": true
+    }
+  ],
+  "native_fallback_cases": [
+    {
+      "atlas": 215678976,
+      "text": "한 글A",
+      "caller": 7340032,
+      "byte_identical": true
+    },
+    {
+      "atlas": 6422528,
+      "text": "한 글A",
+      "caller": 148789,
+      "byte_identical": true
+    },
+    {
+      "atlas": 215678976,
+      "text": "原文 A~",
+      "caller": 148789,
+      "byte_identical": true
+    }
+  ],
+  "callee_saved_registers_and_stack_preserved": true,
+  "writes_confined_to_atlas_scratch_stack_and_optional_font_cache": true,
+  "decoded_pixels_exact": true,
+  "writes_confined_to_atlas_and_scratch_stack": false,
+  "cases": [
+    {
+      "group": "story-overwrite",
+      "number": 0,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 0,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 1,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 9,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 10,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 32767,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 99999999,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "story-space",
+      "number": 2147483647,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 0,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 1,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 9,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 10,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 32767,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 99999999,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-space",
+      "number": 2147483647,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "battle-overwrite",
+      "number": 0,
+      "port": 1,
+      "uploads": 6
+    },
+    {
+      "group": "load-error",
+      "number": 0,
+      "port": 1,
+      "uploads": 3
+    },
+    {
+      "group": "battle-data-missing",
+      "number": 0,
+      "port": 1,
+      "uploads": 3
+    },
+    {
+      "group": "controller",
+      "number": 0,
+      "port": 1,
+      "uploads": 2
+    },
+    {
+      "group": "controller",
+      "number": 0,
+      "port": 2,
+      "uploads": 2
+    },
+    {
+      "group": "controller",
+      "number": 0,
+      "port": 3,
+      "uploads": 2
+    },
+    {
+      "group": "controller",
+      "number": 0,
+      "port": 4,
+      "uploads": 2
+    }
+  ],
+  "production_artifacts_unchanged": true,
+  "translation_sha256": "fa477c9cc7e70d0518bfee0d9d08da15b8f966b93f77b4b2557f5f0751eb0498",
+  "runtime_header_sha256": "9f5f93935f9148d09d72131a37671c3ea89207a6ac98e185542167a73f9bbf68",
+  "actual_gameplay_visual_review_pending": true
+}

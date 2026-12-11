@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "cold_boot": true,
+  "vm_snapshot_used": false,
+  "iso_sha256": "f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8",
+  "xbe_sha256": "06178bb0738a6364310016c4d797d33ad88c250395f5daf588a3ed5f41242fb3",
+  "native_bios_and_xbox_kernel": true,
+  "ram_mb": 64,
+  "immutable_private_bytes_checked": 658888,
+  "song_and_controls_hooks_exact": true,
+  "native_nt_imports_resolved": {
+    "open": "0x80016976",
+    "read": "0x80017467",
+    "close": "0x80020696"
+  },
+  "original_hdd_eeprom_isolated": true,
+  "game_memory_written": false,
+  "real_xbox_hardware_tested": false,
+  "user_reported_ending_completed": true,
+  "normal_process_shutdown": true
+}

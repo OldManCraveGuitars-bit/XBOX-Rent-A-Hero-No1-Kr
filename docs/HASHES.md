@@ -1,25 +1,26 @@
-# v0.88 SHA-256
-
-파일 이름 변경은 해시에 영향을 주지 않습니다. `SHA256SUMS.txt`는 릴리스에 첨부한4개 파일의 실제 바이트에서 계산했습니다.
+# 비공식 한글패치 v1.1 SHA-256
 
 | 배포 파일 | 크기(bytes) | SHA-256 |
 | --- | ---: | --- |
-| [Rent-A-Hero-No1-Kr-Patcher-v0.88.exe](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v0.88/Rent-A-Hero-No1-Kr-Patcher-v0.88.exe) | 121,417,486 | `253a279adf0d0bd1f8ff8ae4d2938fe469b9b8e3c593fdcd6deb75dece55acc0` |
-| [Rent-A-Hero-No1-Kr-patch-data-v0.88.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v0.88/Rent-A-Hero-No1-Kr-patch-data-v0.88.zip) | 109,681,796 | `66f5827a4101fd2d21d3259059528e476f57e267945cc2ecfb2baff5a5480870` |
-| [hakuX-Integrated-QA2-RentHero-20261202.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v0.88/hakuX-Integrated-QA2-RentHero-20261202.apk) | 7,043,451 | `b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09` |
-| [hakuX-Integrated-QA2-RentHero-source-20261202.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v0.88/hakuX-Integrated-QA2-RentHero-source-20261202.zip) | 44,158,013 | `c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5` |
+| [Rent-A-Hero-No1-Kr-Patcher-v1.1.exe](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/Rent-A-Hero-No1-Kr-Patcher-v1.1.exe) | 121,623,132 | `fad0c4a44e5c1ec53f6e4c935f28093f672ecae4eea634d4f5059546b26acda6` |
+| [Rent-A-Hero-No1-Kr-patch-data-v1.1.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/Rent-A-Hero-No1-Kr-patch-data-v1.1.zip) | 109,885,631 | `1fff90e1cd97ea9d0868b17e3439edd016f8098a19bff391ef5b0c5aaef13264` |
+| [hakuX-Integrated-QA2-RentHero-20261202.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-RentHero-20261202.apk) | 7,043,451 | `b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09` |
+| [hakuX-Integrated-QA2-RentHero-source-20261202.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-RentHero-source-20261202.zip) | 44,158,013 | `c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5` |
 
 | 게임 이미지 — 원본은 직접 준비 | 크기(bytes) | SHA-256 |
 | --- | ---: | --- |
 | 일본판 원본 전체 ISO | 7,825,162,240 | `4fdc1663078327dbb045d48eb38022bc736e2fda4aadcbd4fcdb11f6bfe23047` |
-| v0.88 패치 결과 XISO | 2,482,765,824 | `806bc4b9a2d468b0a6652c103b2ed25479a9620a79da47b37ffbf14e59fa641f` |
+| v1.1 패치 결과 XISO | 2,483,879,936 | `f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8` |
 
-검증용으로 재구성한 일본판 compact XISO의 SHA-256은 `e739a3e23e4c91323541bbdc302f1f76baa678525c00134c2fb5be0af1af6dc7`입니다. compact 이미지의 컨테이너 레이아웃에 따라 전체 해시는 달라질 수 있으며, 패처는 내부1451파일의 경로·크기·SHA-256으로 원본을 확인합니다. 이미 한글 패치를 적용한 이미지는 입력으로 사용하지 않습니다.
+compact 원본은 내부 파일 1,451개의 경로·크기·SHA-256으로 확인합니다.
+이미 한글화된 이미지에는 적용하지 않습니다. 컨테이너 모양이 달라도 지원하는
+일본판 원본이면 패치 결과 전체 해시는 위 값과 같습니다.
 
-APK 내부 `libhakuxcore.so`: `6d63948f6be87d6e997ff9f83b179a3de8b64a96cc9aad08ec5df4a975ff05da`.
-
-Windows PowerShell에서 확인:
+검증에 사용한 r8의 전체 ISO 해시는 `eec0e163fc6246ae3fd852624c95adf59d74094883ffb285a6e35b374cc7ed0c`입니다.
+v1.1은 그 이미지의 게임 파일 1,452개를 그대로 보존하고, 파일 사이 미사용
+영역의 구형 실행파일 잔재만 0으로 정리했으므로 전체 ISO 해시는 달라집니다.
+실행 파일·글리프·시나리오·음원·영상·모델 데이터는 r8과 같습니다.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Rent-A-Hero-No1-Kr-Patcher-v0.88.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Rent-A-Hero-No1-Kr-Patcher-v1.1.exe'
 ```

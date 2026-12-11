@@ -80,7 +80,7 @@ class Disc:
             if right: node(right*4)
         node(0)
 
-def layout(manifest, patches):
+def layout(manifest, patches, additions=(), target_layout=None, target_size=None):
     root = dict(name='', path='', directory=True, children=[])
     nodes = {'':root}
     for path in sorted(manifest['directories'], key=lambda s: (len(PurePosixPath(s).parts),s.upper())):
@@ -89,8 +89,9 @@ def layout(manifest, patches):
         nodes[path] = item
         parent = str(p.parent)
         nodes['' if parent=='.' else parent]['children'].append(item)
-    for row in manifest['files']:
+    for row in list(manifest['files'])+list(additions):
         p = safe_path(row['path'])
+        if str(p) in nodes:raise PatchError('패치 파일 경로가 중복됐습니다.')
         item = dict(name=p.name,path=str(p),directory=False,
                     size=patches.get(str(p),{}).get('patched_size',row['size']))
         nodes[str(p)] = item
@@ -128,9 +129,34 @@ def layout(manifest, patches):
     sector=34
     for item in [v for v in ordered if v['directory']]+[v for v in ordered if not v['directory']]:
         item['sector']=sector; sector+=(item['size']+SECTOR-1)//SECTOR
+    size=(sector*SECTOR+0xffff)//0x10000*0x10000
+    if target_layout is not None:
+        wanted={r['path']:r for r in target_layout}
+        if len(wanted)!=len(target_layout) or set(wanted)!=set(nodes):
+            raise PatchError('출력 파일 배치 목록이 다릅니다.')
+        if not isinstance(target_size,int) or target_size%0x10000 or target_size<=0:
+            raise PatchError('출력 이미지 크기가 잘못됐습니다.')
+        spans=[]
+        for item in ordered:
+            row=wanted[item['path']]
+            if row['directory']!=item['directory'] or row['sector']<34 or row['size']<item['size']:
+                raise PatchError('출력 파일 배치가 잘못됐습니다.')
+            if not item['directory'] and row['size']!=item['size']:
+                raise PatchError('출력 파일 크기가 다릅니다.')
+            if item['directory']:
+                if row['size']%SECTOR:raise PatchError('출력 폴더 크기가 잘못됐습니다.')
+                item['table'].extend(b'\xff'*(row['size']-item['size']))
+            item['sector']=row['sector'];item['size']=row['size']
+            lo=row['sector']*SECTOR;hi=lo+(row['size']+SECTOR-1)//SECTOR*SECTOR
+            if hi>target_size:raise PatchError('출력 파일이 이미지 범위를 벗어납니다.')
+            if hi>lo:spans.append((lo,hi))
+        spans.sort()
+        if any(a[1]>b[0] for a,b in zip(spans,spans[1:])):
+            raise PatchError('출력 파일 배치가 겹칩니다.')
+        size=target_size
     for item in ordered[1:]:
         struct.pack_into('<II',item['parent']['table'],item['entry_offset']+4,item['sector'],item['size'])
-    return root, ordered, (sector*SECTOR+0xffff)//0x10000*0x10000
+    return root, ordered, size
 
 def apply(source, destination, bundle, notify=lambda percent,message:None, cancel=None, verify_only=False):
     source=Path(source).resolve(); destination=Path(destination).resolve()
@@ -146,6 +172,15 @@ def apply(source, destination, bundle, notify=lambda percent,message:None, cance
         with zipfile.ZipFile(bundle) as z:
             metadata=json.loads(z.read('manifest.json'))
             manifest=metadata['source_files']; patches={r['path']:r for r in metadata['patches']}
+            additions=metadata.get('additions',[])
+            source_names={r['path'] for r in manifest['files']}
+            if len(patches)!=len(metadata['patches']) or not set(patches)<=source_names:
+                raise PatchError('차분 파일 목록이 잘못됐습니다.')
+            added_names=[str(safe_path(r['path'])) for r in additions]
+            if len(set(added_names))!=len(added_names) or set(added_names)&source_names:
+                raise PatchError('추가 파일 경로가 중복됐습니다.')
+            root,nodes,size=layout(manifest,patches,additions,metadata.get('target_layout'),metadata['target_size'])
+            if size!=metadata['target_size']:raise PatchError('출력 이미지 크기 검사가 실패했습니다.')
             if manifest['file_count']!=1451 or len(manifest['files'])!=1451:
                 raise PatchError('패치 데이터가 올바르지 않습니다.')
             disc=Disc(source)
@@ -188,11 +223,14 @@ def apply(source, destination, bundle, notify=lambda percent,message:None, cance
                 if hashlib.sha256(result).hexdigest()!=row['patched_sha256']:
                     raise PatchError('패치 차분 검사가 실패했습니다: '+path)
                 replacements[path]=result
+            for row in additions:
+                check();result=z.read(row['data'])
+                if len(result)!=row['size'] or hashlib.sha256(result).hexdigest()!=row['sha256']:
+                    raise PatchError('추가 파일 검사가 실패했습니다: '+row['path'])
+                replacements[row['path']]=result
             if verify_only:
                 return dict(version=metadata['version'],verified_only=True,source_sha256=source_sha,
-                            source_files_verified=1451,patch_files_verified=len(replacements))
-            root,nodes,size=layout(manifest,patches)
-            if size!=metadata['target_size']:raise PatchError('출력 이미지 크기 검사가 실패했습니다.')
+                            source_files_verified=1451,patch_files_verified=len(patches),added_files_verified=len(additions))
             if shutil.disk_usage(destination.parent).free<size+64*1024*1024:
                 raise PatchError('저장 공간이 부족합니다. 약 2.5GB 이상의 공간을 확보해주세요.')
             descriptor=bytearray(z.read('descriptor.bin'))
@@ -230,7 +268,7 @@ def apply(source, destination, bundle, notify=lambda percent,message:None, cance
             notify(100,'한국어 패치를 완료했습니다.')
             return dict(version=metadata['version'],output=str(destination),size=size,
                         source_sha256=source_sha,target_sha256=actual,source_files_verified=1451,
-                        patch_files_verified=len(replacements),source_preserved=True)
+                        patch_files_verified=len(patches),added_files_verified=len(additions),source_preserved=True)
     finally:
         if disc:disc.close()
         if temporary is not None:temporary.unlink(missing_ok=True)

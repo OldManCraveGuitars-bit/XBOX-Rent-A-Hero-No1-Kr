@@ -1,4 +1,4 @@
-"""Rent A Hero No.1 Korean v0.88: Windows GUI and testable CLI."""
+"""Rent A Hero No.1 Korean v1.1: Windows GUI and testable CLI."""
 from pathlib import Path
 import argparse,json,queue,sys,threading,time,traceback
 from engine import apply, PatchError
@@ -9,22 +9,22 @@ def bundle_path():
 def gui():
     import tkinter as tk
     from tkinter import ttk,filedialog,messagebox
-    root=tk.Tk();root.title('Rent A Hero No.1 한국어 패처 v0.88')
+    root=tk.Tk();root.title('Rent A Hero No.1 한국어 패처 v1.1')
     root.geometry('740x490');root.minsize(680,460)
     style=ttk.Style(root);style.theme_use('vista' if 'vista' in style.theme_names() else 'clam')
     style.configure('TLabel',font=('맑은 고딕',10));style.configure('TButton',font=('맑은 고딕',10))
     outer=ttk.Frame(root,padding=24);outer.pack(fill='both',expand=True)
     ttk.Label(outer,text='Rent A Hero No.1',font=('맑은 고딕',20,'bold')).pack(anchor='w')
-    ttk.Label(outer,text='한국어 패치 v0.88 · 원본 ISO는 보존하고 새 파일을 만듭니다.').pack(anchor='w',pady=(3,18))
+    ttk.Label(outer,text='비공식 한글패치 v1.1 정식버전 · 원본 ISO는 보존하고 새 파일을 만듭니다.').pack(anchor='w',pady=(3,18))
     source=tk.StringVar();output=tk.StringVar();status=tk.StringVar(value='일본판 원본 ISO 또는 XISO를 선택해주세요.')
     def select_source():
         p=filedialog.askopenfilename(title='일본판 원본 ISO 선택',filetypes=[('Xbox ISO / XISO','*.iso'),('모든 파일','*.*')])
         if p:
             source.set(p)
-            if not output.get():output.set(str(Path(p).with_name('Rent-A-Hero-No1-KO-v0.88.xiso.iso')))
+            if not output.get():output.set(str(Path(p).with_name('Rent-A-Hero-No1-KO-v1.1.xiso.iso')))
     def select_output():
         p=filedialog.asksaveasfilename(title='새 한국어 XISO 저장 위치',defaultextension='.iso',
-            initialfile='Rent-A-Hero-No1-KO-v0.88.xiso.iso',filetypes=[('Xbox XISO','*.iso')])
+            initialfile='Rent-A-Hero-No1-KO-v1.1.xiso.iso',filetypes=[('Xbox XISO','*.iso')])
         if p:output.set(p)
     inputs=[]
     for title,var,command in [('원본 ISO',source,select_source),('저장할 XISO',output,select_output)]:

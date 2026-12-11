@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "version": "v1.1",
+  "iso_sha256": "f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8",
+  "size": 2483879936,
+  "end_tested_r8_iso_sha256": "eec0e163fc6246ae3fd852624c95adf59d74094883ffb285a6e35b374cc7ed0c",
+  "all_1452_game_files_byte_exact_to_end_tested_r8": true,
+  "descriptor_and_all_directory_tables_byte_exact": true,
+  "executable_and_runtime_unchanged": true,
+  "only_unreferenced_padding_cleaned": true,
+  "cleaned_gaps": [
+    {
+      "offset": 1854211812,
+      "size": 1739036,
+      "nonzero_bytes": 602754,
+      "old_sha256": "af9540c26af6257ee946b547923793911cd80e092b241c8eb24db6178b5fe088"
+    }
+  ],
+  "all_unreferenced_padding_zero": true
+}

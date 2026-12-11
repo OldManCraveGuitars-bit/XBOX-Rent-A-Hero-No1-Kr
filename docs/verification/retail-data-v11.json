@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "version": "v1.1",
+  "xbe_sha256": "06178bb0738a6364310016c4d797d33ad88c250395f5daf588a3ed5f41242fb3",
+  "exact_end_tested_r8_bytes": true,
+  "user_reported_ending_completed": true,
+  "original_xbox_hardware_tested": false,
+  "ram_mb": 64,
+  "static_memory_saved_kib": 1696,
+  "additional_static_memory_vs_japanese_kib": 1100,
+  "certificate_titleid_region_media_flags_exact": true,
+  "tls_entry_stack_heap_import_headers_exact": true,
+  "nt_kernel_import_ordinals_preserved": true,
+  "new_file_io_readonly_synchronous": true,
+  "xdvdfs_all_1452_files_within_bounds_no_overlap": true,
+  "fatx_filename_max_bytes": 28,
+  "max_file_bytes": 125751296,
+  "original_save_io_and_save_format_unchanged": true,
+  "other_1450_r7_files_byte_exact": true,
+  "all_43_rle_frames_bounded_and_exact": true,
+  "all_18_section_digests_valid": true,
+  "compiled_runtime_proofs": {
+    "font-verification.json": {
+      "sha256": "0e8b7746d45cc7904c8c2cac16ee9d280c0ac64dea2389e81acccf5d1b4cc898",
+      "checks": 15409,
+      "passed": true
+    },
+    "song-verification.json": {
+      "sha256": "b6ac12cc6bacdd20a2d5d3bc80ca3d606bc609abc29dc759dd0ab4e05985c665",
+      "checks": null,
+      "passed": true
+    },
+    "frontend-verification.json": {
+      "sha256": "d8794f43e56c9d9d87cbd4be8e7ce6d491f870d30691ee782af967ff780cc7f3",
+      "checks": null,
+      "passed": true
+    },
+    "controls-tests/verification.json": {
+      "sha256": "e3227bbd83210992cb785294b8345612ae0c2db8b33e19b82db8594bd897eb91",
+      "checks": 268,
+      "passed": true
+    }
+  },
+  "old_emulator_savestates_restore_old_code": true,
+  "basis_r8_iso_sha256": "eec0e163fc6246ae3fd852624c95adf59d74094883ffb285a6e35b374cc7ed0c",
+  "release_iso_sha256": "f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8",
+  "release_all_game_files_match_basis": true
+}

@@ -1,0 +1,14 @@
+{
+  "left_deadzone": 0.20,
+  "right_deadzone": 0.20,
+  "camera_yaw_degrees_per_second": 55,
+  "camera_pitch_degrees_per_second": 25,
+  "camera_indoor_yaw_limit_degrees": 50,
+  "camera_pitch_limit_degrees": 8,
+  "camera_indoor_pitch_limit_degrees": 4,
+  "camera_turn_limit_degrees_per_second": 65,
+  "camera_turn_smoothing": 0.12,
+  "camera_follow_smoothing": 0.25,
+  "camera_collision_radius": 0.22,
+  "lock_marker_size": 28
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "corrections": 253,
+  "by_scope": {
+    "scenario": 216,
+    "executable": 30,
+    "mail-row": 7
+  },
+  "preserved_in_r8_and_v11": true
+}

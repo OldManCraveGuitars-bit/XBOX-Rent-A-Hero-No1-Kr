@@ -7,3 +7,5 @@
 - Python 런타임과 PyInstaller로 Windows 패처 EXE를 만듭니다. 소스 빌드 의존성은 `requirements-build.txt`에 있습니다.
 
 에뮬레이터 원본: [rfandango/hakuX](https://github.com/rfandango/hakuX).
+
+- 게임 내 폰트 압축 해제에 Mark Adler의 puff 2.3을 사용합니다. 원본 라이선스는 [licenses/puff.txt](licenses/puff.txt), 수정 표시를 포함한 소스는 `runtime/retail_codec/`에 있습니다.
