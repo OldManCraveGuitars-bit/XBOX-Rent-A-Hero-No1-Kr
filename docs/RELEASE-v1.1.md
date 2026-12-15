@@ -1,3 +1,21 @@
+## Android 통합 QA2 코드 13 · 2026-12-16
+
+**[Android APK 다운로드](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-code13.apk)** · [대응 소스와 라이선스](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-code13-source.zip) · [SHA-256](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-code13-SHA256SUMS.txt)
+
+중간 저장 후 캐시를 정리하는 시간을 줄였습니다. 스파이크아웃에서는 로그아웃해도 열려 있는 Xbox Live 캐시 파일 때문에 중간 저장이 막히던 문제도 고쳤습니다. 실제 게임 세이브를 기록 중일 때는 계속 중간 저장을 차단합니다.
+
+게임 중 **뒤로 가기 → Save state → 빈 슬롯**으로 저장하고 **Load state**에서 같은 슬롯을 불러오세요. 첫 저장은 캐시 복사에 몇 초 걸릴 수 있습니다. 저장이 끝날 때까지 앱을 종료하지 마세요.
+
+**hakuX Integrated QA2**를 한 번 설치하면 령 II, 환마 귀무자, 렌타 히어로 No.1, 스파이크아웃을 실행할 수 있습니다.
+
+- **기존 통합 QA2를 쓰고 있다면** 앱을 삭제하지 말고 업데이트하세요. 같은 패키지와 서명을 사용해 기존 설정과 세이브를 유지합니다.
+- **QA1, FFII QA, Spikeout KR 또는 공식 앱을 쓴다면** QA2가 별도 설치됩니다. 원래 앱의 Xbox 하드 디스크 메뉴에서 일반 세이브를 ZIP으로 내보내고 QA2로 가져오세요. 같은 슬롯은 교체되므로 먼저 백업하고, 새 앱에서 불러오기를 확인할 때까지 기존 앱을 보관하세요.
+- hakuX 1.3.0 기반 비공식 테스트판입니다. ARM64 Android 9 이상과 Vulkan 지원 GPU가 필요합니다. 기존 드라이버 설정을 유지하며 Turnip을 자동 설치하지 않습니다. 기기에 따라 별도 호환 드라이버가 필요할 수 있습니다.
+
+령 II 촬영 화면 백화, 귀무자 배경 가림, 렌타 히어로 부팅 문제와 스파이크아웃 실행 파일 로드 제한 수정을 유지했습니다. 스파이크아웃 동영상의 대사를 양쪽에서 들을 수 있고 트레이닝 중 캐릭터도 바꿀 수 있습니다.
+
+게임 패치와 패처는 기존 v1.1 버전을 그대로 사용하세요. 이전 APK와 대응 소스는 보관용입니다. 새 APK는 `1.3.0-integrated-qa2-savefix`(코드 13)입니다. APK SHA-256은 `2eb3a23db61df7eda73d991a3dc5581c5703041fac941ae721c6f23e4aaa9b52`입니다.
+
 ![한국어 타이틀](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/raw/v1.1/docs/screenshots/title.png)
 
 # 렌타 히어로 No.1 — 비공식 한글패치 v1.1 정식버전
@@ -67,11 +85,14 @@
 | --- | --- |
 | `Rent-A-Hero-No1-Kr-Patcher-v1.1.exe` | 차분이 내장된 Windows 독립 실행 패처 |
 | `Rent-A-Hero-No1-Kr-patch-data-v1.1.zip` | 소스 실행·패처 재빌드용 차분. EXE 사용자는 별도 다운로드 불필요 |
-| `hakuX-Integrated-QA2-RentHero-20261202.apk` | DVD 인증 종료 문제를 수정한 기존 Android ARM64용 비공식 APK |
-| `hakuX-Integrated-QA2-RentHero-source-20261202.zip` | APK 전체 대응 소스·의존성·빌드 절차·라이선스 |
-| `SHA256SUMS.txt` | 위 배포 파일 4개의 SHA-256 |
+| `hakuX-Integrated-QA2-code13.apk` | **권장** · ARM64용 통합 QA2 업데이트 |
+| `hakuX-Integrated-QA2-code13-source.zip` | 새 QA2 대응 소스와 빌드 안내 |
+| `hakuX-Integrated-QA2-code13-SHA256SUMS.txt` | 새 APK와 대응 소스의 SHA-256 |
+| `hakuX-Integrated-QA2-RentHero-20261202.apk` | 이전 QA2 코드 11 보관용 |
+| `hakuX-Integrated-QA2-RentHero-source-20261202.zip` | 이전 QA2 코드 11 대응 소스 |
+| `SHA256SUMS.txt` | 기존 패처·차분과 이전 QA2 파일의 SHA-256 |
 
-게임 패치 버전 v1.1과 APK 버전 `1.3.0-integrated-qa2-rentfix`는 별개입니다. APK와 대응 소스는 이전 공개판과 같은 바이트입니다. 원본 게임 ISO·BIOS·사용자 세이브·서명 개인 키는 배포하지 않습니다.
+원본 게임 ISO·BIOS·사용자 세이브·서명 개인 키는 배포하지 않습니다.
 
 ## 패치 방법
 
@@ -83,7 +104,7 @@
 
 **새 이미지로 완전히 다시 부팅한 뒤 게임 내 일반 저장을 불러오세요.** 기존 에뮬레이터 강제저장은 이전 실행 코드와 메모리 배치까지 복원합니다. 일반 게임 세이브의 타이틀 ID·형식은 유지합니다.
 
-Android에서는 첨부한 기존 QA2 APK를 사용합니다. 같은 APK가 설치되어 있다면 재설치할 필요가 없습니다. LB가 흰색(White), L3/R3가 스틱 버튼으로 연결되어 있어야 합니다.
+Android에서는 QA2 코드 13을 권장합니다. LB가 흰색(White), L3/R3가 스틱 버튼으로 연결되어 있어야 합니다.
 Xbox 본체에서는 개조 게임을 실행할 수 있는 환경이 필요합니다. 게임 폴더로 실행할 경우 파일을 전부 복사하고 **KR_SONG.BIN을 DEFAULT.XBE와 같은 폴더에 포함**하세요.
 
 ## 검증한 범위
@@ -106,7 +127,7 @@ Xbox 본체에서는 개조 게임을 실행할 수 있는 환경이 필요합�
 ![한국어 대사](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/raw/v1.1/docs/screenshots/dialogue.png)
 ![엔딩 보컬 표기 — ISO 디코딩](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/raw/v1.1/docs/screenshots/ending-vocals-v11.png)
 
-[전체 화면·설치 설명](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/tree/v1.1) · [APK 설명](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/blob/v1.1/emulator/README-KO.md)
+[전체 화면·설치 설명](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/tree/v1.1) · [APK 설명](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/blob/main/emulator/README-KO.md)
 
 ## SHA-256
 
@@ -114,6 +135,8 @@ Xbox 본체에서는 개조 게임을 실행할 수 있는 환경이 필요합�
 | --- | ---: | --- |
 | [Rent-A-Hero-No1-Kr-Patcher-v1.1.exe](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/Rent-A-Hero-No1-Kr-Patcher-v1.1.exe) | 121,623,132 | `fad0c4a44e5c1ec53f6e4c935f28093f672ecae4eea634d4f5059546b26acda6` |
 | [Rent-A-Hero-No1-Kr-patch-data-v1.1.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/Rent-A-Hero-No1-Kr-patch-data-v1.1.zip) | 109,885,631 | `1fff90e1cd97ea9d0868b17e3439edd016f8098a19bff391ef5b0c5aaef13264` |
+| [hakuX-Integrated-QA2-code13.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-code13.apk) | 7,043,451 | `2eb3a23db61df7eda73d991a3dc5581c5703041fac941ae721c6f23e4aaa9b52` |
+| [hakuX-Integrated-QA2-code13-source.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-code13-source.zip) | 44,166,844 | `dd791d0cfb473532474cc9c1b635a6b975ee20bec9a3fba9d3bad420c6a74371` |
 | [hakuX-Integrated-QA2-RentHero-20261202.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-RentHero-20261202.apk) | 7,043,451 | `b58d5ad610e5395832014ea79c29ad150ef230343156a2f96fa1557f61a69c09` |
 | [hakuX-Integrated-QA2-RentHero-source-20261202.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/releases/download/v1.1/hakuX-Integrated-QA2-RentHero-source-20261202.zip) | 44,158,013 | `c2295d7fbd0ba66f54090b9a56c0e39455f487b5b7a8593c178226370a6fd4e5` |
 
@@ -131,6 +154,6 @@ compact 원본의 전체 해시는 디스크 배치에 따라 달라질 수 있�
 
 `f598be15d49dad59825af113f10e80c8ca3bec76072eac0d659bf666c57c5bb8`
 
-[원본·전체 해시 목록](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/blob/v1.1/docs/HASHES.md)
+[원본·전체 해시 목록](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr/blob/main/docs/HASHES.md)
 
 한글화: **기타 깎는 노인**. SEGA와 무관한 비공식 패치이며 원본 게임 이미지는 포함하지 않습니다.
